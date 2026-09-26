@@ -213,17 +213,6 @@ const HelpPage = ({ colorMode, onToggleColorMode }) => {
             <Typography variant="body1" paragraph>
               If a publisher has disabled embedding, EquiViewer tells you so you can try another upload. (The full version also searches YouTube for alternatives; this demo has no server to search with.)
             </Typography>
-            <Typography variant="body1">
-              Instantly convert any YouTube link by replacing{" "}
-              <Box component="code" sx={{ fontFamily: "monospace", fontSize: "0.85rem", color: "secondary.main" }}>
-                www.youtube.com
-              </Box>{" "}
-              with{" "}
-              <Box component="code" sx={{ fontFamily: "monospace", fontSize: "0.85rem", color: "secondary.main" }}>
-                phasethru.vercel.app
-              </Box>{" "}
-              in your address bar.
-            </Typography>
           </AccordionDetails>
         </Accordion>
 
