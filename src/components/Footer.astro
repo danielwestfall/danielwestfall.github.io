@@ -1,9 +1,13 @@
 ---
-const today = new Date();
+import { PROJECTS } from '../consts';
 ---
 
 <footer>
-  &copy; {new Date().getFullYear()} Daniel Westfall. All rights reserved.
+  <nav class="footer-projects" aria-label="Projects">
+    <a href="/projects">Projects</a>
+    {PROJECTS.map((project) => <a href={project.url}>{project.name}</a>)}
+  </nav>
+  <p class="copyright">&copy; {new Date().getFullYear()} Daniel Westfall. All rights reserved.</p>
   <div class="social-links">
     <a href="https://www.linkedin.com/in/danielwestfall/" target="_blank">
       <span class="sr-only">Follow me on LinkedIn (opens in new tab)</span>
@@ -118,6 +122,23 @@ const today = new Date();
 		color: var(--md-sys-color-on-surface-variant);
 		text-align: center;
 		transition: background-color 0.3s ease, color 0.3s ease;
+	}
+	.footer-projects {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.25rem 1.5rem;
+		margin-bottom: 0.75rem;
+	}
+	.footer-projects a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		color: var(--md-sys-color-primary);
+		font-weight: 600;
+	}
+	.copyright {
+		margin: 0;
 	}
 	.social-links {
 		display: flex;

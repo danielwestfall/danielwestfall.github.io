@@ -1,5 +1,6 @@
 ---
 // Navigation Drawer Component for Mobile Navigation
+import { WCAG_HUB_URL, EQUIVIEWER_URL } from '../consts';
 ---
 
 <nav-drawer class="navigation-drawer">
@@ -40,14 +41,24 @@
             <span slot="headline">Blog</span>
           </md-list-item>
           
+          <md-list-item href="/projects" type="link">
+            <md-icon slot="start">apps</md-icon>
+            <span slot="headline">Projects</span>
+          </md-list-item>
+
+          <md-list-item href={WCAG_HUB_URL} type="link" class="nav-sub">
+            <md-icon slot="start">menu_book</md-icon>
+            <span slot="headline">Tracking WCAG</span>
+          </md-list-item>
+
+          <md-list-item href={EQUIVIEWER_URL} type="link" class="nav-sub">
+            <md-icon slot="start">smart_display</md-icon>
+            <span slot="headline">EquiViewer</span>
+          </md-list-item>
+
           <md-list-item href="/about" type="link">
             <md-icon slot="start">person</md-icon>
             <span slot="headline">About</span>
-          </md-list-item>
-
-          <md-list-item href="https://codea11y.dev/trackingwcag3/" type="link">
-            <md-icon slot="start">menu_book</md-icon>
-            <span slot="headline">WCAG Plain English Hub</span>
           </md-list-item>
           
           {import.meta.env.DEV && (
@@ -85,6 +96,10 @@
 </nav-drawer>
 
 <style>
+  .nav-sub {
+    padding-inline-start: 1.5rem;
+  }
+
   .navigation-drawer {
     display: none;
   }

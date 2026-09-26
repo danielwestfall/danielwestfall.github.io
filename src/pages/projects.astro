@@ -1,0 +1,50 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import SkipLinks from '../components/SkipLinks.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { PROJECTS } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Projects"
+			description="Accessibility side projects by Daniel Westfall: Tracking WCAG, a plain-English WCAG 3 and 2.2 reference, and EquiViewer, an accessible YouTube player with audio description."
+		/>
+	</head>
+	<body>
+		<SkipLinks />
+		<Header />
+		<main id="main-content">
+			<h1>Projects</h1>
+			<p class="lede">
+				Things I build when I'm not auditing. Each one started as a problem I kept running into in
+				accessibility work, and each one is held to the same WCAG 2.2 AA bar as this site.
+			</p>
+			<ul class="project-grid" role="list">
+				{PROJECTS.map((project) => (
+					<li><ProjectCard project={project} level={2} /></li>
+				))}
+			</ul>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.lede {
+		max-width: 60ch;
+		color: var(--md-sys-color-on-surface-variant);
+	}
+	.project-grid {
+		list-style: none;
+		margin: 2rem 0 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+		gap: 1.5rem;
+	}
+</style>

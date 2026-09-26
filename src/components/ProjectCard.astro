@@ -1,0 +1,114 @@
+---
+import type { Project } from '../consts';
+
+interface Props {
+	project: Project;
+	/** Heading level for the project name, so the card fits the page outline. */
+	level?: 2 | 3;
+}
+
+const { project, level = 3 } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3';
+---
+
+<article class="project-card" aria-labelledby={`project-${project.id}`}>
+	<p class="project-tagline">{project.tagline}</p>
+	<Heading id={`project-${project.id}`} class="project-name">{project.name}</Heading>
+	<p class="project-description">{project.description}</p>
+	<ul class="project-highlights">
+		{project.highlights.map((item) => <li>{item}</li>)}
+	</ul>
+	<div class="project-actions">
+		<a class="project-link project-link-primary" href={project.url}>
+			{project.cta}
+		</a>
+		<a class="project-link" href={`/blog/${project.blog}/`}>
+			Read the launch post<span class="sr-only"> about {project.name}</span>
+		</a>
+		{project.source && (
+			<a class="project-link" href={project.source}>
+				Source on GitHub<span class="sr-only"> for {project.name}</span>
+			</a>
+		)}
+	</div>
+</article>
+
+<style>
+	.project-card {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		padding: 1.5rem;
+		background: var(--md-sys-color-surface-container-low);
+		color: var(--md-sys-color-on-surface);
+		border: 1px solid var(--md-sys-color-outline);
+		border-radius: 16px;
+		height: 100%;
+	}
+	.project-tagline {
+		margin: 0;
+		font-size: 0.85rem;
+		font-weight: 600;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		color: var(--md-sys-color-on-surface-variant);
+	}
+	.project-name {
+		margin: 0;
+		font-family: var(--font-family-display);
+		font-size: 1.75rem;
+		color: var(--md-sys-color-on-surface);
+	}
+	.project-description {
+		margin: 0;
+		font-size: 1rem;
+		line-height: 1.6;
+	}
+	.project-highlights {
+		margin: 0.25rem 0 0;
+		padding-left: 1.25rem;
+		font-size: 0.95rem;
+		line-height: 1.55;
+		color: var(--md-sys-color-on-surface-variant);
+	}
+	.project-highlights li + li {
+		margin-top: 0.35rem;
+	}
+	.project-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin-top: auto;
+		padding-top: 1rem;
+	}
+	.project-link {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		padding: 0.5rem 1rem;
+		border: 1px solid var(--md-sys-color-primary);
+		border-radius: 999px;
+		color: var(--md-sys-color-primary);
+		font-size: 0.95rem;
+		font-weight: 600;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+	.project-link:hover {
+		background: var(--md-sys-color-primary-container);
+		color: var(--md-sys-color-on-primary-container);
+	}
+	.project-link-primary {
+		background: var(--md-sys-color-primary);
+		color: var(--md-sys-color-on-primary);
+		text-decoration: none;
+	}
+	.project-link-primary:hover {
+		background: var(--md-sys-color-on-primary-container);
+		color: var(--md-sys-color-primary-container);
+	}
+	.project-link:focus-visible {
+		outline: var(--c11y-focus-ring);
+		outline-offset: var(--c11y-focus-offset);
+	}
+</style>
