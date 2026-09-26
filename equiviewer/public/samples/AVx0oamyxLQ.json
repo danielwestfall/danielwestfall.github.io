@@ -1,0 +1,94 @@
+{
+  "adSets": [
+    {
+      "id": "sample-timing-demo",
+      "name": "Timing demo",
+      "author": "Daniel Westfall",
+      "description": "Placeholder cues that show pause and duck playback. They don't describe this video.",
+      "ads": [
+        {
+          "id": "sample-ad-1",
+          "time": 3,
+          "text": "This is a sample track, not a real description of this video. Cues like this one pause the video while they are read.",
+          "mode": "pause",
+          "voice": "",
+          "rate": 1,
+          "pitch": 1,
+          "videoRate": 1,
+          "videoVolume": 100,
+          "hotspot": null,
+          "duration": 9.2,
+          "votes": 0
+        },
+        {
+          "id": "sample-ad-2",
+          "time": 12,
+          "text": "This cue ducks instead: the video keeps playing at a lower volume while it is spoken.",
+          "mode": "duck",
+          "voice": "",
+          "rate": 1,
+          "pitch": 1,
+          "videoRate": 1,
+          "videoVolume": 100,
+          "hotspot": null,
+          "duration": 6.4,
+          "votes": 0
+        },
+        {
+          "id": "sample-ad-3",
+          "time": 24,
+          "text": "A real description names what matters on screen and nothing more, and fits a natural gap in the audio.",
+          "mode": "duck",
+          "voice": "",
+          "rate": 1,
+          "pitch": 1,
+          "videoRate": 1,
+          "videoVolume": 100,
+          "hotspot": null,
+          "duration": 7.6,
+          "votes": 0
+        },
+        {
+          "id": "sample-ad-4",
+          "time": 38,
+          "text": "Longer descriptions use pause mode, so nothing important is talked over. Open the AD Editor to write your own track for this video.",
+          "mode": "pause",
+          "voice": "",
+          "rate": 1,
+          "pitch": 1,
+          "videoRate": 1,
+          "videoVolume": 100,
+          "hotspot": null,
+          "duration": 9.2,
+          "votes": 0
+        }
+      ]
+    }
+  ],
+  "diySteps": [
+    {
+      "id": "sample-step-1",
+      "startTime": 0,
+      "endTime": 20,
+      "text": "Sample step one. Say next step to move on.",
+      "voice": "",
+      "rate": 1
+    },
+    {
+      "id": "sample-step-2",
+      "startTime": 20,
+      "endTime": 45,
+      "text": "Sample step two. This segment loops until you say next step.",
+      "voice": "",
+      "rate": 1
+    },
+    {
+      "id": "sample-step-3",
+      "startTime": 45,
+      "endTime": 75,
+      "text": "Sample step three. Map your own steps in the DIY editor.",
+      "voice": "",
+      "rate": 1
+    }
+  ]
+}

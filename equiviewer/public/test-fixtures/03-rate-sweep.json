@@ -1,0 +1,66 @@
+[
+  {
+    "time": 3,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 0.5,
+    "pitch": 1
+  },
+  {
+    "time": 12,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 0.75,
+    "pitch": 1
+  },
+  {
+    "time": 20,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 1.0,
+    "pitch": 1
+  },
+  {
+    "time": 27,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 1.5,
+    "pitch": 1
+  },
+  {
+    "time": 33,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 2.0,
+    "pitch": 1
+  },
+  {
+    "time": 39,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 2.5,
+    "pitch": 1
+  },
+  {
+    "time": 44,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 3.0,
+    "pitch": 1
+  },
+  {
+    "time": 49,
+    "text": "A man in a dark overcoat steps out of a taxi and hurries toward a lit doorway.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 4.0,
+    "pitch": 1
+  }
+]

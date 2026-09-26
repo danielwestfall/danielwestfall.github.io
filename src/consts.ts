@@ -21,9 +21,9 @@ export const SOCIAL_LINKS = {
 // Side projects featured on the homepage, /projects and in the site nav.
 // `blog` is the slug of the launch post in src/content/blog/.
 export const WCAG_HUB_URL = 'https://codea11y.dev/trackingwcag3/';
-// NOTE: phasethru/CNAME says equiviewer.dev, its README says equiviewer.app.
-// Point this at whichever domain the Vercel deployment actually serves.
-export const EQUIVIEWER_URL = 'https://equiviewer.app/';
+// The database-free EquiViewer demo is built from ./equiviewer and served
+// from this site (see scripts/copy-equiviewer.mjs).
+export const EQUIVIEWER_URL = '/equiviewer/video/';
 
 export interface Project {
   id: string;
@@ -57,16 +57,16 @@ export const PROJECTS: Project[] = [
   {
     id: 'equiviewer',
     name: 'EquiViewer',
-    tagline: 'Audio description and hands-free playback for YouTube',
+    tagline: 'Audio description and hands-free playback for YouTube · live demo',
     description:
-      'An accessible video player that lets anyone add audio descriptions to an existing YouTube video, or break a how-to video into looping steps you can control by voice.',
+      'An accessible video player that lets anyone add audio descriptions to an existing YouTube video, or break a how-to video into looping steps you can control by voice. This proof-of-concept runs entirely in your browser.',
     highlights: [
       'Write audio descriptions that are spoken at the right moment, with pause or ducking',
       'DIY mode: loop each step and say "next step" when your hands are busy',
-      'Share and vote on community description tracks, or embed the player on your site',
+      'No sign-in and no server: tracks save in your browser and export as JSON, SSML or DAPT',
     ],
     url: EQUIVIEWER_URL,
-    cta: 'Open EquiViewer',
+    cta: 'Try the EquiViewer demo',
     blog: 'equiviewer-launch',
   },
 ];

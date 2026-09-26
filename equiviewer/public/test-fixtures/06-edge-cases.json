@@ -1,0 +1,50 @@
+[
+  {
+    "time": 0.5,
+    "text": "Very early cue, half a second in, before the player has fully settled.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 1,
+    "pitch": 1
+  },
+  {
+    "time": 10.0,
+    "text": "First of two near-simultaneous cues, three hundred milliseconds apart.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 1,
+    "pitch": 1
+  },
+  {
+    "time": 10.3,
+    "text": "Second of the pair, which the queue must serialise without losing ducking.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 1,
+    "pitch": 1
+  },
+  {
+    "time": 15.0,
+    "text": "Extended cue that pauses the video.",
+    "mode": "pause",
+    "voice": "",
+    "rate": 1,
+    "pitch": 1
+  },
+  {
+    "time": 15.4,
+    "text": "Standard cue arriving while the extended one is still speaking.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 1,
+    "pitch": 1
+  },
+  {
+    "time": 29.5,
+    "text": "Final cue, deliberately long, so that it is still speaking well past the thirty second mark and past the end of the measured window.",
+    "mode": "duck",
+    "voice": "",
+    "rate": 1,
+    "pitch": 1
+  }
+]

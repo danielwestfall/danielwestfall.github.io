@@ -36,7 +36,7 @@ On a phone, the four site links fold behind a **Menu** button. It's a plain disc
 
 The reading panel (text size, spacing, fonts, light/dark/high-contrast themes, reading aids, read aloud) is one script shared by both sites. Because Tracking WCAG lives at `codea11y.dev/trackingwcag3/`, the two share a browser origin, and so they share the saved setting. **Pick dark mode here and Tracking WCAG is already dark when you arrive.**
 
-EquiViewer lives on its own domain, so browsers keep its storage separate, and it keeps its own light/dark toggle. It does get a slim bar at the top linking back here, and the same colours and focus styles.
+EquiViewer now lives here too, as a [browser-only demo](/equiviewer/video/) at `codea11y.dev/equiviewer/`. It's a React app with its own light/dark toggle, but because it shares the origin it also reads the Reading options theme: if you haven't picked a mode inside EquiViewer, it follows the one you chose here. It gets a slim bar at the top linking back to the rest of the site.
 
 ## What the audit caught
 
@@ -45,7 +45,7 @@ Unifying the look was also a chance to re-audit everything against WCAG 2.2 AA. 
 - **EquiViewer's old amber buttons failed contrast.** White text on `#FF8A00` measures 2.36:1, well under the 4.5:1 minimum. Moving to the shared palette fixed every primary button at once.
 - **A faded "engine version" label** was set to 45% opacity and measured 2.09:1. It now uses the standard secondary text colour.
 - **Two controls had no accessible name:** the captions switch in the embedded player, and the expand button on a diagnostics panel. Both now have labels, and the expand button reports `aria-expanded`.
-- **A flash of unreadable text.** EquiViewer renders on the server in its dark theme, but its CSS painted a light background before the app loaded. For a moment, light text sat on a light page. The CSS now defaults to dark until the app picks the viewer's theme.
+- **A flash of unreadable text.** EquiViewer's pages are pre-rendered in its dark theme, but its CSS painted a light background before the app loaded. For a moment, light text sat on a light page. The CSS now defaults to dark until the app picks the viewer's theme.
 - **A new font, a new reflow bug.** The display face I use for headings is wider than the one Tracking WCAG used before. At 320px wide with text at 200%, "Accessibility" no longer fit on one line. Headings can now break inside a word as a last resort.
 
 ## The numbers
