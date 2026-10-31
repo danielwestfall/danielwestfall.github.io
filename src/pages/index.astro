@@ -3,12 +3,14 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import SkipLinks from '../components/SkipLinks.astro';
-import ProjectCard from '../components/ProjectCard.astro';
 import FormattedDate from '../components/FormattedDate.astro';
-import { PROJECTS, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import ProjectCard from '../components/ProjectCard.astro';
+import { A11Y_ARCADE_URL, PROJECTS, SITE_DESCRIPTION, SITE_TITLE, WCAG_HUB_URL } from '../consts';
 import { getCollection } from 'astro:content';
 import { Image } from 'astro:assets';
-import profileImage from '../assets/teacher_tablet.png';
+import TrackingWcagImage from '../assets/projects/tracking-wcag.png';
+import A11yArcadeImage from '../assets/projects/a11yarcade.png';
+import ResumePDF from '../assets/DanielWestfall_Resume.pdf';
 
 const latestPosts = (await getCollection('blog'))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -21,96 +23,660 @@ const latestPosts = (await getCollection('blog'))
 		<BaseHead 
 			title={SITE_TITLE} 
 			description={SITE_DESCRIPTION}
-			keywords="digital accessibility manager, WCAG compliance, accessibility auditing, assistive technology, inclusive design, accessibility training, CPWA certified, accessibility consulting"
+			keywords="Daniel Westfall, CPWA, digital accessibility manager, Tracking WCAG 3, WCAG 2.2, accessibility automation, DHS Trusted Tester, WAS, CPACC, inclusive design"
 		/>
 	</head>
 	<body>
 		<SkipLinks />
 		<Header />
 		<main id="main-content">
-    <section class="hero">
-      <div class="hero-content">
-        <div class="hero-text">
-          <h1>Hi, I'm Daniel Westfall</h1>
-          <p class="subtitle">Digital Accessibility Specialist (CPWA)</p>
-          <p>
-            Welcome to my digital workshop. I write about building more inclusive and accessible
-            experiences across the web and games, and I build tools that put that into practice:
-            a plain-English guide to WCAG, and a video player that adds audio description to
-            YouTube.
-          </p>
-          <div class="cta-buttons">
-            <md-filled-button href="/projects">See My Projects</md-filled-button>
-            <md-outlined-button href="/blog">Read The Blog</md-outlined-button>
+
+      <!-- Full-Width High-Impact Hero Banner -->
+      <section class="hero-banner" aria-labelledby="hero-title">
+        <div class="hero-badge">
+          <span>Digital Accessibility Manager • Automation Architect • CPWA</span>
+        </div>
+        
+        <h1 id="hero-title">Daniel Westfall</h1>
+        
+        <p class="hero-tagline">
+          Transforming digital accessibility into a creative engineering discipline that makes software more resilient, flexible, and human.
+        </p>
+
+        <p class="hero-bio">
+          Holding premier industry credentials—<strong>CPWA</strong>, <strong>WAS</strong>, <strong>CPACC</strong>, and <strong>DHS Trusted Tester</strong>—I combine <strong>18+ years in technical quality assurance & engineering compliance</strong> with over <strong>4 years of specialized enterprise digital accessibility leadership</strong>. I engineer scalable automation ecosystems, eliminate regression risks with localized change-detection databases, and author open-source platforms to future-proof digital products for <strong>WCAG 3.0</strong> and federal mandates.
+        </p>
+
+        <!-- Quick In-Hero Stats -->
+        <div class="hero-stats-row" role="list" aria-label="Career impact highlights">
+          <div class="hero-stat-pill" role="listitem">
+            <span class="stat-value">10M+</span>
+            <span class="stat-title">Users Impacted</span>
+          </div>
+          <div class="hero-stat-pill" role="listitem">
+            <span class="stat-value">17,077</span>
+            <span class="stat-title">Monitored Screens</span>
+          </div>
+          <div class="hero-stat-pill" role="listitem">
+            <span class="stat-value">95%</span>
+            <span class="stat-title">Defect Reduction</span>
+          </div>
+          <div class="hero-stat-pill" role="listitem">
+            <span class="stat-value">8,000+</span>
+            <span class="stat-title">Remediated PDFs</span>
           </div>
         </div>
 
-        <div class="hero-image">
-          <Image 
-            src={profileImage} 
-            alt="Let's explore digital accessibility together!"
-            width={400}
-            height={400}
-            class="profile-image"
-          />
+        <!-- Hero Actions -->
+        <div class="hero-cta-group">
+          <a class="hero-btn hero-btn-primary" href={WCAG_HUB_URL} target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">🚀 </span>Explore Tracking WCAG 3 Hub
+          </a>
+          <a class="hero-btn hero-btn-secondary" href="/about">
+            <span aria-hidden="true">🧭 </span>About & Career Impact
+          </a>
+          <a class="hero-btn hero-btn-outline" href={ResumePDF} download="DanielWestfall_Resume.pdf">
+            <span aria-hidden="true">📄 </span>Download Resume (PDF)
+          </a>
         </div>
-      </div>
+      </section>
 
-    </section>
+      <!-- Featured Platform Spotlight: Tracking WCAG 3 & 2.2 -->
+      <section class="spotlight-section" aria-labelledby="tracking-wcag-heading">
+        <div class="spotlight-header">
+          <span class="section-kicker">Signature Open-Source Platform</span>
+          <h2 id="tracking-wcag-heading">Tracking WCAG: WCAG 3 & 2.2 in Plain English</h2>
+          <p class="spotlight-lede">
+            An open-access standards tracking platform designed to demystify emerging W3C guidelines and statutory mandates for cross-functional teams.
+          </p>
+        </div>
 
-    <section class="home-section" aria-labelledby="projects-heading">
-      <div class="section-head">
-        <h2 id="projects-heading">Projects</h2>
-        <a href="/projects">All projects</a>
-      </div>
-      <ul class="project-grid" role="list">
-        {PROJECTS.map((project) => (
-          <li><ProjectCard project={project} level={3} /></li>
-        ))}
-      </ul>
-    </section>
+        <div class="spotlight-card">
+          <div class="spotlight-visual">
+            <a href={WCAG_HUB_URL} target="_blank" rel="noopener noreferrer" class="image-link">
+              <Image 
+                src={TrackingWcagImage} 
+                alt="Tracking WCAG platform interface displaying the side-by-side comparison between WCAG 2.2 and WCAG 3.0 provisions"
+                width={700}
+                height={400}
+                class="spotlight-image"
+                loading="eager"
+              />
+              <span class="image-overlay-badge">Live Platform: codea11y.dev/trackingwcag3</span>
+            </a>
+          </div>
 
-    <section class="home-section" aria-labelledby="latest-heading">
-      <div class="section-head">
-        <h2 id="latest-heading">Latest from the blog</h2>
-        <a href="/blog">All posts</a>
-      </div>
-      <ul class="post-list" role="list">
-        {latestPosts.map((post) => (
-          <li>
-            <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
-            <p class="post-date"><FormattedDate date={post.data.pubDate} /></p>
-            <p>{post.data.description}</p>
-          </li>
-        ))}
-      </ul>
-    </section>
-  </main>
+          <div class="spotlight-content">
+            <ul class="features-checklist">
+              <li>
+                <strong>245 WCAG 3.0 Draft Provisions in Plain English:</strong>
+                Translated into practical, role-based guidance tailored for Design, Engineering, QA, and Product Management.
+              </li>
+              <li>
+                <strong>87 WCAG 2.2 Criteria Checklists & Code:</strong>
+                Real-world testing checklists, compliant code implementations, and common failure patterns.
+              </li>
+              <li>
+                <strong>Automated Weekly W3C Sync Pipeline:</strong>
+                Automated continuous integration monitoring the W3C Accessibility Guidelines Working Group (AG WG) GitHub repository and pull requests in real time.
+              </li>
+              <li>
+                <strong>Interactive Audit & Scoring Calculators:</strong>
+                Architectural shift analysis tools comparing WCAG 2.2 vs. WCAG 3.0 scoring models to prepare institutions for the DOJ ADA Title II digital accessibility rule.
+              </li>
+            </ul>
+
+            <div class="spotlight-actions">
+              <a class="action-btn action-btn-primary" href={WCAG_HUB_URL} target="_blank" rel="noopener noreferrer">
+                Open Tracking WCAG Hub
+              </a>
+              <a class="action-btn action-btn-secondary" href="https://github.com/danielwestfall/trackingwcag3" target="_blank" rel="noopener noreferrer">
+                View Source on GitHub
+              </a>
+              <a class="action-btn action-btn-text" href="/blog/tracking-wcag-launch/">
+                Read Architecture Post →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Platform Spotlight: A11y Arcade -->
+      <section class="spotlight-section" aria-labelledby="a11y-arcade-heading">
+        <div class="spotlight-header">
+          <span class="section-kicker">Interactive Gamification & Certification Mastery</span>
+          <h2 id="a11y-arcade-heading">A11y Arcade: The Mario Party of Accessibility</h2>
+          <p class="spotlight-lede">
+            An accessible, real-time multiplayer party game and solo training suite for engineering workshops, team meetings, and IAAP CPACC certification prep.
+          </p>
+        </div>
+
+        <div class="spotlight-card">
+          <div class="spotlight-visual">
+            <a href={A11Y_ARCADE_URL} target="_blank" rel="noopener noreferrer" class="image-link">
+              <Image 
+                src={A11yArcadeImage} 
+                alt="A11y Arcade game lobby and multiplayer mode selector interface"
+                width={700}
+                height={400}
+                class="spotlight-image"
+              />
+              <span class="image-overlay-badge">Live Platform: a11yarcade.onrender.com</span>
+            </a>
+          </div>
+
+          <div class="spotlight-content">
+            <ul class="features-checklist">
+              <li>
+                <strong>Dynamic Multiplayer Party Modes:</strong>
+                Featuring the <em>Hot Potato Syndicate</em> (asymmetric risk delegation with audience social dividends) and the <em>Apex Gambler Grand Prix</em> (100m tactical racing engine with gear shifting and pit stops).
+              </li>
+              <li>
+                <strong>CPACC Body of Knowledge Grounded:</strong>
+                Every challenge and question maps directly to the official IAAP domains: Disabilities & AT, Universal Design, and Accessibility Laws/Standards.
+              </li>
+              <li>
+                <strong>Solo & AI Bot Arena:</strong>
+                Practice anytime against simulated domain specialists: Ada Alt-Text (WCAG), Devin Div (Front-End/AT), and Jordan Juris (Policy/Law).
+              </li>
+              <li>
+                <strong>Persistent Leaderboards & Study Hub:</strong>
+                Socket.IO real-time synchronization, weekly standings, and an automatic study hub indexing missed questions with full BoK rationales.
+              </li>
+            </ul>
+
+            <div class="spotlight-actions">
+              <a class="action-btn action-btn-primary" href={A11Y_ARCADE_URL} target="_blank" rel="noopener noreferrer">
+                Play A11y Arcade
+              </a>
+              <a class="action-btn action-btn-secondary" href="https://github.com/danielwestfall/a11yarcade" target="_blank" rel="noopener noreferrer">
+                View Source on GitHub
+              </a>
+              <a class="action-btn action-btn-text" href="/blog/a11y-arcade-launch/">
+                Read Launch Post →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Enterprise Leadership & Architecture -->
+      <section class="home-section" aria-labelledby="leadership-heading">
+        <div class="section-head">
+          <h2 id="leadership-heading">Enterprise Leadership & Technical Innovations</h2>
+          <a href="/about" class="view-all-link">Full Experience & Details →</a>
+        </div>
+
+        <div class="innovation-grid">
+          <article class="innovation-card">
+            <span class="card-icon" aria-hidden="true">🤖</span>
+            <h3>AI & axe-core Compliance Dashboard</h3>
+            <p>
+              Architected a centralized compliance dashboard integrating axe-core, custom Python crawlers, and AI models continuously monitoring <strong>17,077 screens and 8,000+ PDFs</strong> across 8 curriculum products.
+            </p>
+          </article>
+
+          <article class="innovation-card">
+            <span class="card-icon" aria-hidden="true">🔍</span>
+            <h3>Localized Change-Detection Engine</h3>
+            <p>
+              Engineered a delta change-detection database that automatically sweeps production platforms, detecting layout modifications and catching unreviewed agile code updates before public release.
+            </p>
+          </article>
+
+          <article class="innovation-card">
+            <span class="card-icon" aria-hidden="true">🎨</span>
+            <h3>QuaverMusic "Creatives" Vue.js Suite</h3>
+            <p>
+              Accessibility SME & Lead Auditor specifying keyboard snap-to-points with synchronized Audio Descriptions (AD) for video sound effects, interactive music notation editors, and DAW sequencers.
+            </p>
+          </article>
+
+          <article class="innovation-card">
+            <span class="card-icon" aria-hidden="true">⚡</span>
+            <h3>AI-Assisted PDF Remediation Pipeline</h3>
+            <p>
+              Developed Python document workflows with <code>opendataloader-pdf</code> to extract tag trees and bounding boxes, accelerating document turnaround by <strong>80% (from 5 days to 1 day per document)</strong>.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Featured Projects Section -->
+      <section class="home-section" aria-labelledby="projects-heading">
+        <div class="section-head">
+          <h2 id="projects-heading">Featured Open-Source Projects</h2>
+          <a href="/projects" class="view-all-link">All projects →</a>
+        </div>
+        <ul class="project-grid" role="list">
+          {PROJECTS.map((project) => (
+            <li><ProjectCard project={project} level={3} /></li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- Latest From the Blog -->
+      <section class="home-section" aria-labelledby="latest-heading">
+        <div class="section-head">
+          <h2 id="latest-heading">Latest from the blog</h2>
+          <a href="/blog" class="view-all-link">All posts →</a>
+        </div>
+        <ul class="post-list" role="list">
+          {latestPosts.map((post) => (
+            <li>
+              <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
+              <p class="post-date"><FormattedDate date={post.data.pubDate} /></p>
+              <p class="post-desc">{post.data.description}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+    </main>
 		<Footer />
 	</body>
 </html>
 
 <style>
-  .home-section {
-    margin-top: 3rem;
+  /* High-Impact Hero Banner */
+  .hero-banner {
+    background: var(--md-sys-color-surface-container-low);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 20px;
+    padding: 3rem 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
   }
+
+  .hero-badge {
+    display: inline-block;
+    background: var(--md-sys-color-primary);
+    color: var(--md-sys-color-on-primary);
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-banner h1 {
+    font-family: var(--font-family-display);
+    font-size: clamp(2.25rem, 1.8rem + 2vw, 3.25rem);
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 0.75rem 0;
+    line-height: 1.15;
+  }
+
+  .hero-tagline {
+    font-size: clamp(1.15rem, 1rem + 0.5vw, 1.35rem);
+    line-height: 1.45;
+    font-weight: 500;
+    color: var(--md-sys-color-primary);
+    margin: 0 0 1.25rem 0;
+    max-width: 820px;
+  }
+
+  .hero-bio {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 2rem 0;
+    max-width: 860px;
+  }
+
+  /* In-Hero Stats Row */
+  .hero-stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .hero-stat-pill {
+    background: var(--md-sys-color-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .stat-value {
+    font-family: var(--font-family-display);
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--md-sys-color-primary);
+    line-height: 1.1;
+  }
+
+  .stat-title {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  /* Hero Call-to-Action Buttons */
+  .hero-cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+
+  .hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px; /* Touch target */
+    padding: 0.65rem 1.5rem;
+    border-radius: 999px;
+    font-family: var(--font-family-primary);
+    font-size: 0.975rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .hero-btn:focus-visible {
+    outline: var(--c11y-focus-ring);
+    outline-offset: var(--c11y-focus-offset);
+  }
+
+  .hero-btn-primary {
+    background: var(--md-sys-color-primary);
+    color: var(--md-sys-color-on-primary);
+    border: 1px solid var(--md-sys-color-primary);
+  }
+
+  .hero-btn-primary:hover {
+    background: var(--md-sys-color-on-primary-container);
+    color: var(--md-sys-color-primary-container);
+    transform: translateY(-2px);
+  }
+
+  .hero-btn-secondary {
+    background: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .hero-btn-secondary:hover {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    border-color: var(--md-sys-color-primary);
+    transform: translateY(-2px);
+  }
+
+  .hero-btn-outline {
+    background: transparent;
+    color: var(--md-sys-color-primary);
+    border: 1px solid var(--md-sys-color-primary);
+  }
+
+  .hero-btn-outline:hover {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    transform: translateY(-2px);
+  }
+
+  /* Spotlight Section: Tracking WCAG */
+  .spotlight-section {
+    margin-top: 3.5rem;
+  }
+
+  .spotlight-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .section-kicker {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--md-sys-color-primary);
+    margin-bottom: 0.35rem;
+  }
+
+  .spotlight-header h2 {
+    font-family: var(--font-family-display);
+    font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 0.5rem 0;
+  }
+
+  .spotlight-lede {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: var(--md-sys-color-on-surface-variant);
+    max-width: 800px;
+    margin: 0;
+  }
+
+  .spotlight-card {
+    background: var(--md-sys-color-surface-container-low);
+    border: 2px solid var(--md-sys-color-primary);
+    border-radius: 20px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .spotlight-visual {
+    position: relative;
+  }
+
+  .image-link {
+    display: block;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    box-shadow: var(--box-shadow);
+  }
+
+  .image-link:focus-visible {
+    outline: var(--c11y-focus-ring);
+    outline-offset: var(--c11y-focus-offset);
+  }
+
+  .spotlight-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+
+  .image-link:hover .spotlight-image {
+    transform: scale(1.015);
+  }
+
+  .image-overlay-badge {
+    position: absolute;
+    bottom: 0.85rem;
+    right: 0.85rem;
+    background: rgba(20, 19, 22, 0.85);
+    backdrop-filter: blur(4px);
+    color: #ffffff;
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .features-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .features-checklist li {
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--md-sys-color-on-surface);
+    position: relative;
+    padding-left: 1.75rem;
+  }
+
+  .features-checklist li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--md-sys-color-primary);
+    font-weight: 700;
+    font-size: 1.15rem;
+  }
+
+  .features-checklist strong {
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .spotlight-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.5rem 1.25rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .action-btn:focus-visible {
+    outline: var(--c11y-focus-ring);
+    outline-offset: var(--c11y-focus-offset);
+  }
+
+  .action-btn-primary {
+    background: var(--md-sys-color-primary);
+    color: var(--md-sys-color-on-primary);
+    border: 1px solid var(--md-sys-color-primary);
+  }
+
+  .action-btn-primary:hover {
+    background: var(--md-sys-color-on-primary-container);
+    color: var(--md-sys-color-primary-container);
+  }
+
+  .action-btn-secondary {
+    background: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .action-btn-secondary:hover {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    border-color: var(--md-sys-color-primary);
+  }
+
+  .action-btn-text {
+    color: var(--md-sys-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .action-btn-text:hover {
+    color: var(--md-sys-color-on-surface);
+  }
+
+  /* Enterprise Innovations Grid */
+  .home-section {
+    margin-top: 3.5rem;
+  }
+
   .section-head {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
     gap: 0.5rem 1rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
   }
+
   .section-head h2 {
     margin: 0;
     font-family: var(--font-family-display);
-    font-size: 2rem;
+    font-size: clamp(1.6rem, 1.3rem + 0.8vw, 2rem);
+    color: var(--md-sys-color-on-surface);
   }
-  .section-head a {
+
+  .view-all-link {
     font-weight: 600;
+    color: var(--md-sys-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
-  .project-grid,
+
+  .innovation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.25rem;
+  }
+
+  .innovation-card {
+    background: var(--md-sys-color-surface-container-low);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+
+  .innovation-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--md-sys-color-primary);
+  }
+
+  .card-icon {
+    font-size: 1.75rem;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+  }
+
+  .innovation-card h3 {
+    font-family: var(--font-family-display);
+    font-size: 1.15rem;
+    color: var(--md-sys-color-on-surface);
+    margin: 0;
+  }
+
+  .innovation-card p {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--md-sys-color-on-surface-variant);
+    margin: 0;
+  }
+
+  /* Projects Grid */
+  .project-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: 1.5rem;
+  }
+
+  /* Blog List */
   .post-list {
     list-style: none;
     margin: 0;
@@ -118,27 +684,65 @@ const latestPosts = (await getCollection('blog'))
     display: grid;
     gap: 1.5rem;
   }
-  .project-grid {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  }
+
   .post-list li {
     padding-bottom: 1.25rem;
     border-bottom: 1px solid var(--md-sys-color-outline-variant);
   }
+
   .post-list li:last-child {
     border-bottom: none;
   }
+
   .post-list h3 {
     margin: 0 0 0.25rem;
     font-size: 1.3rem;
     line-height: 1.35;
   }
-  .post-list p {
+
+  .post-list h3 a {
+    color: var(--md-sys-color-on-surface);
+    text-decoration: none;
+  }
+
+  .post-list h3 a:hover {
+    color: var(--md-sys-color-primary);
+    text-decoration: underline;
+  }
+
+  .post-desc {
     margin: 0.25rem 0 0;
     font-size: 1rem;
     color: var(--md-sys-color-on-surface-variant);
+    line-height: 1.5;
   }
-  .post-list .post-date {
+
+  .post-date {
     font-size: 0.9rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin: 0;
+  }
+
+  /* Responsive Adjustments */
+  @media (min-width: 860px) {
+    .spotlight-card {
+      grid-template-columns: 1.1fr 1fr;
+      align-items: center;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .hero-banner {
+      padding: 2rem 1.25rem;
+    }
+    .hero-cta-group {
+      flex-direction: column;
+    }
+    .hero-btn {
+      width: 100%;
+    }
+    .spotlight-card {
+      padding: 1.25rem;
+    }
   }
 </style>

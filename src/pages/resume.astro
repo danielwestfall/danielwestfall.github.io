@@ -6,100 +6,298 @@ import ResumePDF from "../assets/DanielWestfall_Resume.pdf";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Resume — Daniel Westfall</title>
+    <title>Resume — Daniel Westfall, CPWA</title>
+    <meta name="description" content="Professional resume of Daniel Westfall, CPWA - Digital Accessibility Manager, Automation Architect, and IAAP Certified Accessibility Leader." />
     <meta name="robots" content="noindex" />
     <style>
       /* Minimal, print-first styles for ATS and printing */
-      :root{color-scheme: light dark}
-      body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:#000; background:#fff; margin:0; padding:1rem;}
-      a{color:inherit}
-      .container{max-width:800px;margin:0 auto}
-      h1{font-size:1.25rem;margin-bottom:0}
-      h2{font-size:1rem;margin:1rem 0 0.25rem}
-      p, li{font-size:0.95rem;line-height:1.4;margin:0.25rem 0}
-      header{margin-bottom:0.75rem}
-      .meta{margin-bottom:1rem}
-      ul{padding-left:1.1rem}
-      .section{margin-top:0.75rem}
-      /* Ensure black text for printing */
-      @media print{
-        a:link, a:visited { color: #000; text-decoration: none }
-        * { -webkit-print-color-adjust: exact; print-color-adjust: exact }
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font-family: "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+        color: #111;
+        background: #fff;
+        margin: 0;
+        padding: 1.5rem;
+        line-height: 1.45;
+      }
+      a {
+        color: #1825cc;
+        text-decoration: underline;
+      }
+      .container {
+        max-width: 820px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 1.85rem;
+        margin: 0 0 0.25rem 0;
+        font-family: "Lexend", sans-serif;
+        color: #000;
+      }
+      .subtitle {
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: #222;
+        margin: 0 0 0.5rem 0;
+      }
+      h2 {
+        font-size: 1.15rem;
+        margin: 1.25rem 0 0.4rem;
+        border-bottom: 2px solid #222;
+        padding-bottom: 0.2rem;
+        font-family: "Lexend", sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #000;
+      }
+      h3 {
+        font-size: 1.02rem;
+        margin: 0.75rem 0 0.2rem;
+        font-family: "Lexend", sans-serif;
+      }
+      p, li {
+        font-size: 0.925rem;
+        margin: 0.2rem 0;
+      }
+      header {
+        margin-bottom: 1rem;
+        border-bottom: 3px double #222;
+        padding-bottom: 0.6rem;
+      }
+      .meta {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.4rem 1rem;
+        font-size: 0.9rem;
+      }
+      .meta p {
+        margin: 0;
+      }
+      ul {
+        padding-left: 1.25rem;
+        margin: 0.4rem 0 0.75rem;
+      }
+      li {
+        margin-bottom: 0.35rem;
+      }
+      .job-header {
+        display: flex;
+        justify-content: space-between;
+        font-weight: 700;
+        font-size: 0.975rem;
+        margin-top: 0.75rem;
+      }
+      .job-meta {
+        display: flex;
+        justify-content: space-between;
+        font-style: italic;
+        font-size: 0.875rem;
+        color: #444;
+        margin-bottom: 0.35rem;
+      }
+      .impact-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.4rem 1rem;
+        list-style: square;
+      }
+      
+      /* Ensure black text and clean breaks for printing */
+      @media print {
+        body {
+          padding: 0;
+          color: #000;
+          background: #fff;
+        }
+        a:link, a:visited {
+          color: #000;
+          text-decoration: underline;
+        }
+        .no-print {
+          display: none !important;
+        }
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+      @media (max-width: 600px) {
+        .impact-list {
+          grid-template-columns: 1fr;
+        }
+        .job-header, .job-meta {
+          flex-direction: column;
+        }
       }
     </style>
   </head>
   <body>
     <main class="container" role="main" aria-label="Printable resume">
       <header>
-        <h1>Daniel Westfall</h1>
+        <h1>Daniel Westfall, CPWA</h1>
+        <p class="subtitle">Digital Accessibility Manager | Automation Architect | IAAP Certified Accessibility Leader</p>
         <div class="meta">
-          <p>Digital Accessibility Manager</p>
-          <p><a href="/">danielwestfall.github.io</a> • <a href={ResumePDF} download>Download PDF</a></p>
+          <p><strong>Location:</strong> Murfreesboro, TN</p>
+          <p>
+            <strong>Contact:</strong> 
+            <a href="mailto:Dwwestfall@protonmail.com">Dwwestfall@protonmail.com</a> • (404) 519-1101
+          </p>
+          <p>
+            <strong>Connect:</strong> 
+            <a href="https://www.linkedin.com/in/danielwestfall/">LinkedIn</a> • 
+            <a href="https://codea11y.dev/">codea11y.dev</a> • 
+            <a href="https://codea11y.dev/trackingwcag3/">WCAG 3 Hub</a> • 
+            <a href="https://github.com/danielwestfall">GitHub</a>
+          </p>
+          <p class="no-print">
+            <a href={ResumePDF} download>Download Original PDF</a>
+          </p>
         </div>
       </header>
 
-      <section class="section" aria-labelledby="summary">
-        <h2 id="summary">Professional Summary</h2>
-        <p><strong>Certified Digital Accessibility Leader</strong> (CPWA, Trusted Tester) with 4+ years of progressive experience specializing in accessibility governance, inclusive product strategy, and technical execution. Expert in implementing and enforcing WCAG 2.2 AA standards across large-scale digital platforms.</p>
+      <section aria-labelledby="summary">
+        <h2 id="summary">About Me & Mission</h2>
+        <p>
+          Certified digital accessibility leader, automation architect, and front-end consultant who bridges the gap between regulatory requirements, modern software engineering, and authentic user experience. Combines <strong>18+ years of technical quality assurance, laboratory testing, and engineering compliance</strong> (Braun Intertec, Golder Associates) with over <strong>4 years of specialized enterprise digital accessibility leadership</strong> at QuaverEd. Pioneered scalable compliance ecosystems: architecting AI-powered web and PDF crawlers across <strong>17,077 screens and 8,000+ PDFs</strong>, engineering localized change-detection databases to eliminate regressions, auditing and providing remediation specifications for complex interactive creation suites in <strong>Vue.js</strong>, and authoring open-source knowledge platforms to future-proof digital assets for <strong>WCAG 3.0</strong> and federal mandates.
+        </p>
       </section>
 
-      <section class="section" aria-labelledby="expertise">
-        <h2 id="expertise">Technical Expertise</h2>
-        <ul>
-          <li>Design Systems: Accessible UI Components, documentation, technical specs</li>
-          <li>Testing & Auditing: Manual testing (Trusted Tester), automated scanning (axe, WAVE)</li>
-          <li>Assistive Technology: JAWS, NVDA, VoiceOver, TalkBack</li>
-          <li>Standards: WCAG 2.2, Section 508, ARIA</li>
-          <li>Dev & Tools: HTML, CSS, JavaScript, GitHub</li>
+      <section aria-labelledby="impact">
+        <h2 id="impact">Enterprise Impact by the Numbers</h2>
+        <ul class="impact-list">
+          <li><strong>10,000,000+</strong> Students, teachers, and creators impacted globally</li>
+          <li><strong>28,000</strong> Schools supported across all 50 U.S. states and 44 countries</li>
+          <li><strong>95%</strong> Defect backlog reduction achieved in Jira/Asana over 4 years</li>
+          <li><strong>17,077</strong> Individual web screens continuously monitored across 8 curricula</li>
+          <li><strong>8,000+</strong> Complex digital documents and PDF resources remediated to 85% compliance</li>
+          <li><strong>80%</strong> Acceleration in PDF remediation turnaround (from 5 days to 1 day per document) using AI automation</li>
+          <li><strong>24</strong> Core reusable UI components audited and verified in enterprise design systems</li>
+          <li><strong>5</strong> Cross-functional colleagues personally coached and mentored to earn IAAP CPACC certification</li>
         </ul>
       </section>
 
-      <section class="section" aria-labelledby="experience">
+      <section aria-labelledby="experience">
         <h2 id="experience">Professional Experience</h2>
 
-        <h3>Digital Accessibility Manager — QuaverEd</h3>
-        <p>Nashville, TN — October 2024 – Present</p>
+        <div class="job-header">
+          <span>Digital Accessibility Manager — QuaverEd</span>
+          <span>Nashville, TN</span>
+        </div>
+        <div class="job-meta">
+          <span>Enterprise Accessibility Management & Governance</span>
+          <span>10/2024 – Present</span>
+        </div>
         <ul>
-          <li>Led accessibility strategy and governance; implemented policies to drive inclusive design adoption</li>
-          <li>Provided technical guidance and validated code samples for compliant front-end implementation</li>
+          <li>Direct enterprise digital accessibility strategy and governance across 20+ customer-facing digital applications, platforms, and curriculum ecosystems.</li>
+          <li>Architected and deployed the automated <strong>axe-core + AI compliance dashboard</strong> monitoring <strong>17,077 screens and 8,000+ PDFs</strong>.</li>
+          <li>Engineered the localized <strong>change-detection database</strong> and automated scanner to catch unreviewed releases and eliminate regressions.</li>
+          <li>Direct the accessibility roadmap to future-proof content for <strong>DOJ ADA Title II</strong>, <strong>Section 508</strong>, and <strong>WCAG 3.0 draft provisions</strong>, authoring the <a href="https://codea11y.dev/trackingwcag3/">codea11y.dev/trackingwcag3</a> knowledge platform.</li>
+          <li>Owned accessibility intake and operational backlog in Jira/Asana, achieving a <strong>95% defect backlog reduction over 4 years</strong> and cutting critical compliance risks by <strong>75%</strong>.</li>
+          <li>Audited and verified <strong>24 core UI design system components</strong> serving <strong>10M+ users globally</strong>.</li>
+          <li>Established structured user research channels partnering directly with screen reader power users and individuals with disabilities in User Acceptance Testing (UAT).</li>
         </ul>
 
-        <h3>Accessibility Audit Team Lead — QuaverEd</h3>
-        <p>Nashville, TN — April 2023 – October 2024</p>
+        <div class="job-header">
+          <span>Accessibility Audit Team Lead — QuaverEd</span>
+          <span>Nashville, TN</span>
+        </div>
+        <div class="job-meta">
+          <span>Audit Team Leadership & Conformance Reporting</span>
+          <span>04/2023 – 10/2024</span>
+        </div>
         <ul>
-          <li>Directed and executed audits for web apps and multimedia to ensure WCAG 2.2 AA compliance</li>
-          <li>Authored Accessibility Conformance Reports (ACRs) and VPATs</li>
+          <li>Directed accessibility evaluations across 3,000+ screens, media players, and online documents against WCAG 2.2 AA and Section 508.</li>
+          <li>Authored customized Accessibility Conformance Reports (<strong>ACRs / VPATs 2.4</strong>) across all product lines for state, municipal, and public school procurement.</li>
+          <li>Designed and led internal accessibility training programs; personally coached and mentored <strong>5 cross-functional team members to earn their IAAP CPACC credentials</strong>.</li>
+          <li>Conducted rigorous manual screen reader audits (JAWS, NVDA, VoiceOver) across dynamic interactive media and web applications.</li>
         </ul>
 
-        <h3>Accessibility Auditor — QuaverEd</h3>
-        <p>Nashville, TN — August 2022 – April 2023</p>
+        <div class="job-header">
+          <span>Accessibility Auditor — QuaverEd</span>
+          <span>Nashville, TN</span>
+        </div>
+        <div class="job-meta">
+          <span>Technical Auditing & Developer Remediation Guidance</span>
+          <span>08/2022 – 04/2023</span>
+        </div>
         <ul>
-          <li>Performed manual testing with screen readers across multiple OS and browsers</li>
+          <li>Conducted comprehensive manual and automated accessibility testing across 50+ web applications on Windows, macOS, and ChromeOS, improving baseline compliance scores by <strong>18% on average</strong>.</li>
+          <li>Translated complex WCAG criteria into actionable code recommendations and bug fixes in HTML, CSS, JavaScript, and WAI-ARIA.</li>
         </ul>
 
-        <h3>Calibration Technician — K&amp;S Associates</h3>
-        <p>Nashville, TN — April 2022 – August 2022</p>
+        <div class="job-header" style="margin-top:1.25rem;">
+          <span>Field Service Technician (Quality Assurance & Compliance) — Braun Intertec Corporation</span>
+          <span>Lenexa, KS</span>
+        </div>
+        <div class="job-meta">
+          <span>Engineering Compliance & Quality Assurance</span>
+          <span>03/2015 – 03/2018</span>
+        </div>
+        <ul>
+          <li>Performed rigorous on-site quality assurance inspections and regulatory compliance evaluations on major engineering and construction infrastructure projects.</li>
+          <li>Verified technical implementations against strict municipal codes, blueprint specifications, and statutory guidelines.</li>
+          <li>Authored daily technical compliance documentation and communicated directly with project managers, civil engineers, and regulatory inspectors.</li>
+        </ul>
 
-        <h3>Manager & Founder — Coffee Talk</h3>
-        <p>Olathe, KS — March 2018 – July 2021</p>
+        <div class="job-header">
+          <span>Field Equipment & Warehouse Supervisor / Laboratory Technician — Golder Associates (now WSP)</span>
+          <span>Atlanta, GA</span>
+        </div>
+        <div class="job-meta">
+          <span>Laboratory Quality Control & Operational Logistics (14-Year Tenure)</span>
+          <span>06/1998 – 05/2012</span>
+        </div>
+        <ul>
+          <li>Managed laboratory quality control, technical equipment calibration, and operational logistics for a premier global geotechnical and environmental engineering consultancy.</li>
+          <li>Developed Standard Operating Procedures (SOPs) and implemented comprehensive audit protocols to maintain strict data integrity and quality standards.</li>
+        </ul>
       </section>
 
-      <section class="section" aria-labelledby="education">
-        <h2 id="education">Certifications & Education</h2>
+      <section aria-labelledby="platforms">
+        <h2 id="platforms">Signature Platforms & Technical Innovations</h2>
         <ul>
-          <li>CPWA — IAAP (January 2025)</li>
-          <li>WAS — IAAP (January 2025)</li>
-          <li>CPACC — IAAP (May 2024)</li>
-          <li>Trusted Tester — U.S. DHS (April 2022)</li>
-          <li>Assistive Technology Certifications — Freedom Scientific / NV Access (Aug 2023)</li>
-          <li>Google UX Design Certificate — Coursera/Google (Feb 2022)</li>
-          <li>MERN Full Stack — MIT xPro (Sep 2021)</li>
-          <li>Associate of Arts in Multimedia and Web Design — Art Institute of Atlanta (June 2002)</li>
+          <li><strong>Plain English WCAG 3.0 & 2.2 Knowledge Hub (<a href="https://codea11y.dev/trackingwcag3/">codea11y.dev/trackingwcag3</a>):</strong> 245 WCAG 3.0 draft provisions & 87 WCAG 2.2 criteria translated into practical, plain-English guidance with an automated weekly W3C sync pipeline.</li>
+          <li><strong>A11y Arcade (<a href="https://a11yarcade.onrender.com/">a11yarcade.onrender.com</a>):</strong> Accessible, real-time multiplayer party game and solo training suite for CPACC certification mastery, featuring dynamic game modes (Hot Potato Syndicate, Apex Gambler Grand Prix), AI bot peers, and automated study hub.</li>
+          <li><strong>Automated AI & axe-core Compliance Dashboard:</strong> Centralized monitoring dashboard integrating axe-core, custom Python crawlers, and AI evaluation models across 17,077 screens and 8,000+ PDFs.</li>
+          <li><strong>Localized Change-Detection Database & Regression Catching:</strong> Periodically sweeps web platforms to detect DOM modifications and flag unreviewed agile updates before production.</li>
+          <li><strong>Automated Video & Media Accessibility Crawlers:</strong> Enforces WCAG 1.2 and CVAA time-based media compliance, verifying captions (CC), audio descriptions (AD), and transcripts.</li>
+          <li><strong>AI-Assisted PDF Remediation Pipeline:</strong> Utilizes Python and <code>opendataloader-pdf</code> to automate structural tag trees, accelerating turnaround by 80% across 8,000+ assets.</li>
+          <li><strong>QuaverMusic's "Creatives" Suite (Vue.js) Accessibility Architecture:</strong> Accessibility SME and Lead Auditor specifying keyboard snap-to-points with synchronized Audio Descriptions (AD) for video sound effects timelines, interactive sheet music editors, drum sequencers, and acoustic waveform synthesizers.</li>
         </ul>
       </section>
 
-      <footer style="margin-top:1.25rem;font-size:0.9rem;color:#333">
-        <p>Generated for printing / ATS consumption — simplified layout and plain HTML.</p>
+      <section aria-labelledby="skills">
+        <h2 id="skills">Technical Skills & Competencies</h2>
+        <ul>
+          <li><strong>Accessibility Standards & Frameworks:</strong> WCAG 2.2 / 2.1 (AA/AAA), W3C WCAG 3.0 Draft Tracking, DOJ ADA Titles II & III, Section 508, Section 504, CVAA, EN 301 549, European Accessibility Act (EAA), WAI-ARIA 1.2, VPAT 2.4 / ACR Authoring.</li>
+          <li><strong>Assistive Technologies:</strong> JAWS (Certified), NVDA (Expert Certified), VoiceOver (iOS/macOS), ChromeVox, TalkBack, Native Keyboard-Only Navigation, Screen Magnification (ZoomText).</li>
+          <li><strong>Automation, AI & QA Testing:</strong> axe-core, axe DevTools Pro, WAVE, Python Web Crawlers & Bots, opendataloader-pdf, Localized Delta Databases, Media Scanners (CC, AD), CI/CD & GitHub Actions Integration.</li>
+          <li><strong>Development & UI Technologies:</strong> HTML5 (Semantic), CSS3, JavaScript (ES6+), Vue.js, React, Next.js, MERN Stack, Design Systems & Component Libraries, REST APIs.</li>
+          <li><strong>Design & Collaboration Tools:</strong> Figma, Jira, Asana, VS Code, Git, GitHub, Adobe Acrobat Pro (TouchUp Reading Order / PAC 2021).</li>
+          <li><strong>Methodologies & Leadership:</strong> Shift-Left QA Strategy, Inclusive User Research (UAT with Disabled Users), Community of Practice Leadership, CPACC Mentorship, Public Sector Procurement Governance.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="education">
+        <h2 id="education">Credentials & Education</h2>
+        <ul>
+          <li><strong>CPWA (Certified Professional in Web Accessibility)</strong> — International Association of Accessibility Professionals (IAAP) | 2025</li>
+          <li><strong>WAS (Web Accessibility Specialist)</strong> — IAAP | 2025</li>
+          <li><strong>CPACC (Certified Professional in Accessibility Core Competencies)</strong> — IAAP | 2024</li>
+          <li><strong>DHS Trusted Tester Certification (# TT-2204-02664)</strong> — Department of Homeland Security (DHS) CXD | 2022</li>
+          <li><strong>JAWS Certified Individual</strong> — Freedom Scientific | 2023</li>
+          <li><strong>NVDA Expert Certified</strong> — NV Access Limited | 2023</li>
+          <li><strong>Google UX Design Professional Certificate</strong> — Google / Coursera | 2022</li>
+          <li><strong>Professional Certificate in Coding: Full Stack Development (MERN)</strong> — MIT xPro | 2021</li>
+          <li><strong>Associate of Arts (A.A.) in Multimedia & Web Design</strong> — The Art Institute of Atlanta | 2002</li>
+        </ul>
+      </section>
+
+      <footer style="margin-top:2rem;font-size:0.85rem;color:#555;border-top:1px solid #ccc;padding-top:1rem;text-align:center;">
+        <p>Daniel Westfall, CPWA • <a href="mailto:Dwwestfall@protonmail.com">Dwwestfall@protonmail.com</a> • <a href="https://codea11y.dev/">https://codea11y.dev/</a> • Murfreesboro, TN</p>
       </footer>
     </main>
   </body>

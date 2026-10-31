@@ -1,5 +1,5 @@
 ---
-import { SITE_TITLE } from '../consts';
+import { SITE_TITLE, WCAG_HUB_URL } from '../consts';
 import HeaderLink from './HeaderLink.astro';
 import ReadingPanel from './ReadingPanel.astro';
 import NavigationDrawer from './NavigationDrawer.astro';
@@ -63,12 +63,13 @@ import NavigationDrawer from './NavigationDrawer.astro';
 
     <div class="internal-links desktop-nav">
       <md-text-button href="/">Home</md-text-button>
+      <md-text-button href={WCAG_HUB_URL} target="_blank" rel="noopener noreferrer">Tracking WCAG</md-text-button>
+      <md-text-button href="/projects">Projects</md-text-button>
       <md-text-button href="/blog">Blog</md-text-button>
+      <md-text-button href="/about">About</md-text-button>
       {import.meta.env.DEV && (
         <md-text-button href="/components">Style Guide</md-text-button>
       )}
-      <md-text-button href="/projects">Projects</md-text-button>
-      <md-text-button href="/about">About</md-text-button>
     </div>
     
     <div class="header-actions">

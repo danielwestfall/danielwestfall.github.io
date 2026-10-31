@@ -1,6 +1,6 @@
 ---
 // Navigation Drawer Component for Mobile Navigation
-import { WCAG_HUB_URL, EQUIVIEWER_URL } from '../consts';
+import { A11Y_ARCADE_URL, WCAG_HUB_URL } from '../consts';
 ---
 
 <nav-drawer class="navigation-drawer">
@@ -51,9 +51,9 @@ import { WCAG_HUB_URL, EQUIVIEWER_URL } from '../consts';
             <span slot="headline">Tracking WCAG</span>
           </md-list-item>
 
-          <md-list-item href={EQUIVIEWER_URL} type="link" class="nav-sub">
-            <md-icon slot="start">smart_display</md-icon>
-            <span slot="headline">EquiViewer</span>
+          <md-list-item href={A11Y_ARCADE_URL} type="link" class="nav-sub" target="_blank" rel="noopener noreferrer">
+            <md-icon slot="start">sports_esports</md-icon>
+            <span slot="headline">A11y Arcade</span>
           </md-list-item>
 
           <md-list-item href="/about" type="link">

@@ -1,203 +1,1025 @@
 ---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import SkipLinks from '../components/SkipLinks.astro';
+import { Image } from 'astro:assets';
 import AboutHeroImage from "../assets/dw_dogs.jpg";
 import ResumePDF from "../assets/DanielWestfall_Resume.pdf";
-import Layout from "../layouts/BlogPost.astro";
 ---
-<Layout
-  title="About Daniel Westfall"
-  description="Digital Accessibility Manager and CPWA certified professional with expertise in WCAG compliance, accessibility auditing, assistive technologies, and inclusive design. Learn about Daniel's background, certifications, skills, and professional experience in making digital content accessible for everyone."
-  pubDate={new Date("October 17 2025")}
-  heroImage={AboutHeroImage}
->
-  <div class="about-content" itemscope itemtype="https://schema.org/Person">
-    <meta itemprop="name" content="Daniel Westfall" />
-    <meta itemprop="jobTitle" content="Digital Accessibility Manager" />
-    <div class="resume-actions" style="display:flex;gap:1rem;justify-content:center;margin:1rem 0;">
-      <a class="download-resume" href={ResumePDF} download="DanielWestfall_Resume.pdf" rel="noopener noreferrer" aria-label="Download Daniel Westfall resume as PDF">
-        <md-filled-tonal-button>Download Resume (PDF)</md-filled-tonal-button>
-      </a>
-      <a class="view-resume" href={ResumePDF} target="_blank" rel="noopener noreferrer" aria-label="Open Daniel Westfall resume in new tab">
-        <md-text-button>Open Resume</md-text-button>
-      </a>
-    </div>
 
-    <md-elevated-card class="about-section">
-      <div class="card-content">
-        <section aria-labelledby="summary-heading">
-          <h2 id="summary-heading">Professional Summary</h2>
-          <p><strong>Certified Digital Accessibility Leader</strong> (CPWA, Trusted Tester) with 4+ years of progressive experience specializing in <strong>accessibility governance</strong>, <strong>inclusive product strategy</strong>, and technical execution. Expert in implementing and enforcing compliance with <strong>WCAG 2.2 AA standards</strong> across large-scale digital platforms. Proven ability to lead cross-functional teams by providing expert technical guidance (WAI-ARIA, HTML, CSS, JavaScript) and conducting rigorous manual accessibility testing (JAWS, NVDA, VoiceOver) throughout the entire product development lifecycle.</p>
-        </section>
-      </div>
-    </md-elevated-card>
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="About Daniel Westfall, CPWA | Digital Accessibility Manager"
+      description="Digital Accessibility Manager, Automation Architect, and IAAP Certified Accessibility Leader specializing in WCAG compliance, enterprise automation, and inclusive design."
+      keywords="Daniel Westfall, CPWA, digital accessibility manager, accessibility automation, WCAG 3, WCAG 2.2, DHS Trusted Tester, WAS, CPACC, QuaverEd"
+    />
+  </head>
+  <body>
+    <SkipLinks />
+    <Header />
+    <main id="main-content" itemscope itemtype="https://schema.org/Person">
+      <meta itemprop="name" content="Daniel Westfall" />
+      <meta itemprop="jobTitle" content="Digital Accessibility Manager & Automation Architect" />
+      <meta itemprop="address" content="Murfreesboro, TN" />
+      <meta itemprop="email" content="Dwwestfall@protonmail.com" />
+      <meta itemprop="telephone" content="(404) 519-1101" />
 
-    <md-elevated-card class="about-section">
-      <div class="card-content">
-        <section aria-labelledby="expertise-heading">
-          <h2 id="expertise-heading">Technical Expertise</h2>
-          <ul>
-            <li><strong>Design Systems:</strong> Accessible UI Components, design documentation, technical specifications, cross-functional design/eng partnership.</li>
-            <li><strong>Testing & Auditing:</strong> Manual accessibility testing (Trusted Tester methodology), automated scanning (WAVE, axe Dev Tools), compliance audits, usability testing with AT users.</li>
-            <li><strong>Assistive Technology:</strong> JAWS, NVDA, VoiceOver (iOS/macOS), TalkBack, ChromeVox, keyboard-only navigation.</li>
-            <li><strong>Standards & Governance:</strong> WCAG 2.2 (A/AA/AAA), Section 508, ARIA, VPAT/ACR creation, PDF remediation.</li>
-            <li><strong>Development & Tools:</strong> HTML5, CSS3, JavaScript, WAI-ARIA, VS Code, GitHub, Asana.</li>
-          </ul>
-        </section>
-      </div>
-    </md-elevated-card>
+      <!-- Hero Header Section -->
+      <section class="hero" aria-labelledby="about-heading">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 id="about-heading">Daniel Westfall, CPWA</h1>
+            <p class="subtitle">Digital Accessibility Manager • Automation Architect • IAAP Certified Leader</p>
+            <p class="hero-intro">
+              Bridging the gap between statutory mandates, modern software engineering, and authentic user experiences.
+            </p>
 
-    <md-elevated-card class="about-section">
-      <div class="card-content">
-        <section aria-labelledby="experience-heading">
-          <h2 id="experience-heading">Professional Experience</h2>
+            <div class="contact-chips" role="list" aria-label="Location and direct contact details">
+              <span class="chip-item" role="listitem">
+                <span aria-hidden="true">📍</span> Murfreesboro, TN
+              </span>
+              <a class="chip-item chip-link" href="mailto:Dwwestfall@protonmail.com" role="listitem">
+                <span aria-hidden="true">✉️</span> Dwwestfall@protonmail.com
+              </a>
+              <a class="chip-item chip-link" href="tel:4045191101" role="listitem">
+                <span aria-hidden="true">📞</span> (404) 519-1101
+              </a>
+            </div>
 
-          <article class="job-entry">
+            <nav class="connect-nav" aria-label="Professional profiles and projects">
+              <a href="https://www.linkedin.com/in/danielwestfall/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span class="nav-sep" aria-hidden="true">•</span>
+              <a href="https://codea11y.dev/" target="_blank" rel="noopener noreferrer">codea11y.dev</a>
+              <span class="nav-sep" aria-hidden="true">•</span>
+              <a href="https://codea11y.dev/trackingwcag3/" target="_blank" rel="noopener noreferrer">WCAG 3 & Standards Hub</a>
+              <span class="nav-sep" aria-hidden="true">•</span>
+              <a href="https://a11yarcade.onrender.com/" target="_blank" rel="noopener noreferrer">A11y Arcade</a>
+              <span class="nav-sep" aria-hidden="true">•</span>
+              <a href="https://github.com/danielwestfall" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </nav>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href={ResumePDF} download="DanielWestfall_Resume.pdf">
+                Download Resume (PDF)
+              </a>
+              <a class="btn btn-secondary" href="/resume">
+                Open Printable Resume
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <Image 
+              src={AboutHeroImage} 
+              alt="Daniel Westfall with his dogs in a relaxed outdoor setting"
+              width={420}
+              height={420}
+              class="profile-image"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. ABOUT ME & MISSION -->
+      <section class="section-card" aria-labelledby="mission-heading">
+        <h2 id="mission-heading"><span aria-hidden="true">🧭 </span>About Me & Mission</h2>
+        <p class="lead-text">
+          I am a certified digital accessibility leader, automation architect, and front-end consultant who believes that digital accessibility is not a downstream compliance hurdle, but an essential creative discipline that makes software more resilient, flexible, and human.
+        </p>
+        <p>
+          Holding the industry’s premier credentials—including <strong>Certified Professional in Web Accessibility (CPWA)</strong>, <strong>Web Accessibility Specialist (WAS)</strong>, <strong>CPACC</strong>, and <strong>DHS Trusted Tester</strong>—I bridge the gap between regulatory requirements, modern software engineering, and authentic user experience.
+        </p>
+        <p>
+          My journey combines <strong>18+ years of technical quality assurance, laboratory testing, and engineering compliance</strong> (Braun Intertec, Golder Associates) with over <strong>4 years of specialized enterprise digital accessibility leadership</strong> at QuaverEd. Throughout my career, I have pioneered scalable, automation-driven compliance ecosystems: architecting AI-powered web and PDF crawlers across <strong>17,077 screens and 8,000+ PDFs</strong>, engineering localized change-detection databases to eliminate regressions, auditing and providing remediation specifications for complex interactive creation suites in <strong>Vue.js</strong>, and authoring open-source knowledge platforms to future-proof the industry for <strong>WCAG 3.0</strong> and federal mandates.
+        </p>
+      </section>
+
+      <!-- 2. ENTERPRISE IMPACT BY THE NUMBERS -->
+      <section class="section-card" aria-labelledby="impact-heading">
+        <h2 id="impact-heading"><span aria-hidden="true">📊 </span>Enterprise Impact by the Numbers</h2>
+        <div class="impact-grid" role="list" aria-label="Key enterprise metrics">
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">10M+</span>
+            <span class="impact-label">Students, teachers, and creators impacted globally</span>
+          </div>
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">28,000</span>
+            <span class="impact-label">Schools supported across all 50 U.S. states and 44 countries</span>
+          </div>
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">95%</span>
+            <span class="impact-label">Defect backlog reduction achieved in Jira/Asana over 4 years</span>
+          </div>
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">17,077</span>
+            <span class="impact-label">Individual web screens continuously monitored across 8 curricula</span>
+          </div>
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">8,000+</span>
+            <span class="impact-label">Complex digital documents and PDF resources remediated to 85% compliance</span>
+          </div>
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">80%</span>
+            <span class="impact-label">Acceleration in PDF turnaround (from 5 days to 1 day per document) using AI</span>
+          </div>
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">24</span>
+            <span class="impact-label">Core reusable UI design system components audited and verified</span>
+          </div>
+          <div class="impact-stat" role="listitem">
+            <span class="impact-metric">5</span>
+            <span class="impact-label">Cross-functional colleagues personally mentored to earn IAAP CPACC certification</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SIGNATURE PLATFORMS & TECHNICAL INNOVATIONS -->
+      <section class="section-card" aria-labelledby="platforms-heading">
+        <h2 id="platforms-heading"><span aria-hidden="true">🚀 </span>Signature Platforms & Technical Innovations</h2>
+
+        <div class="platform-list">
+          <article class="platform-item">
             <header>
-              <h3>Digital Accessibility Manager</h3>
-              <p><strong>QuaverEd</strong> | Nashville, TN</p>
-              <p><time datetime="2024-10">October 2024</time> – <time>Present</time></p>
+              <h3>1. Plain English WCAG 3.0 & 2.2 Knowledge Hub</h3>
+              <p class="platform-meta"><strong>Live Platform:</strong> <a href="https://codea11y.dev/trackingwcag3/" target="_blank" rel="noopener noreferrer">codea11y.dev/trackingwcag3</a></p>
             </header>
+            <p>An open-access standards tracking platform designed to demystify emerging W3C guidelines and statutory mandates for cross-functional teams.</p>
             <ul>
-              <li><strong>Led accessibility strategy and governance</strong>, implementing policies that drove the adoption of inclusive design and development practices across product and engineering teams.</li>
-              <li>Provided expert technical leadership and consulting by delivering validated HTML, CSS, JavaScript, and WAI-ARIA code samples and detailed technical specifications for compliant front-end implementation.</li>
-              <li>Managed the quality assurance of design system components through continuous audit and refinement, ensuring high standards for all new UI components.</li>
-              <li>Conducted extensive manual accessibility testing with multiple ATs (JAWS, NVDA, VoiceOver) to ensure the quality and usability of new features and component updates.</li>
+              <li><strong>245 WCAG 3.0 Draft Provisions & 87 WCAG 2.2 Criteria:</strong> Translated into practical, plain-English guidance categorized by functional roles (Design, Engineering, QA, Product).</li>
+              <li><strong>Automated Weekly W3C Sync Pipeline:</strong> Custom integration monitoring the W3C Accessibility Guidelines Working Group (AG WG) GitHub repository and pull requests to track proposed changes in real time.</li>
+              <li><strong>Interactive Audit Calculators & Architectural Shift Analyses:</strong> Practical tools comparing WCAG 2.2 vs. WCAG 3.0 scoring, helping institutions future-proof digital assets against the DOJ ADA Title II digital accessibility rule.</li>
             </ul>
           </article>
 
-          <article class="job-entry">
+          <article class="platform-item">
             <header>
-              <h3>Accessibility Audit Team Lead</h3>
-              <p><strong>QuaverEd</strong> | Nashville, TN</p>
-              <p><time datetime="2023-04">April 2023</time> – <time datetime="2024-10">October 2024</time></p>
+              <h3>2. A11y Arcade: Gamified Accessibility & CPACC Certification Mastery</h3>
+              <p class="platform-meta"><strong>Live Game:</strong> <a href="https://a11yarcade.onrender.com/" target="_blank" rel="noopener noreferrer">a11yarcade.onrender.com</a> • <strong>Source:</strong> <a href="https://github.com/danielwestfall/a11yarcade" target="_blank" rel="noopener noreferrer">GitHub</a></p>
             </header>
+            <p>An accessible, real-time multiplayer party game and solo training suite for engineering workshops, team meetings, and IAAP CPACC certification prep.</p>
             <ul>
-              <li><strong>Directed and executed comprehensive accessibility audits</strong> for large digital resources (web apps, multimedia), ensuring strict adherence to WCAG 2.2 AA and Section 508.</li>
-              <li>Developed and led internal workshops and training programs on WCAG and best practices, significantly building organizational capacity and expertise.</li>
-              <li>Authored and maintained detailed Accessibility Conformance Reports (ACRs) and VPATs, providing essential compliance documentation for large institutional stakeholders.</li>
-              <li>Translated complex compliance requirements into clear, actionable feedback and development priorities for engineering and creative teams.</li>
+              <li><strong>Dynamic Multiplayer Game Modes:</strong> Featuring the <em>Hot Potato Syndicate</em> (asymmetric risk delegation with audience social dividends) and the <em>Apex Gambler Grand Prix</em> (100m tactical racing engine with gear shifts and pit stops).</li>
+              <li><strong>IAAP CPACC Body of Knowledge (BoK):</strong> Question bank directly cross-referenced against all three core IAAP domains: Disabilities & Assistive Technologies, Universal Design, and Standards & Governance.</li>
+              <li><strong>Solo & AI Bot Arena:</strong> Train anytime against simulated domain specialists (Ada Alt-Text, Devin Div, Jordan Juris).</li>
+              <li><strong>Persistent Analytics & Study Hub:</strong> Socket.IO real-time synchronization, weekly leaderboards, and an automatic study hub indexing missed questions with full BoK rationales.</li>
             </ul>
           </article>
 
-          <article class="job-entry">
+          <article class="platform-item">
             <header>
-              <h3>Accessibility Auditor</h3>
-              <p><strong>QuaverEd</strong> | Nashville, TN</p>
-              <p><time datetime="2022-08">August 2022</time> – <time datetime="2023-04">April 2023</time></p>
+              <h3>3. Automated AI & axe-core Compliance Dashboard</h3>
+              <p class="platform-meta"><strong>Scale:</strong> 17,077 screens, 2,213 lessons across 8 curricula, and 8,000+ PDFs</p>
             </header>
+            <p>A full-stack centralized monitoring dashboard integrating <strong>axe-core</strong>, custom Python crawlers, and AI evaluation models.</p>
             <ul>
-              <li>Performed hands-on manual testing of web applications using multiple assistive technologies (JAWS, NVDA, VoiceOver) across Windows, macOS, and ChromeOS, validating screen reader compatibility.</li>
-              <li>Collaborated directly with customers and external contractors with disabilities to validate component usability and improve user experience.</li>
-              <li>Created precise, prioritized remediation tickets for development teams, significantly bridging the technical knowledge gap between design and implementation.</li>
+              <li>Automatically maps enterprise platform architecture and executes scheduled accessibility sweeps.</li>
+              <li>Continuously evaluates DOM structures, color contrast, keyboard interaction models, and ARIA attributes at scale.</li>
+              <li>Visualizes platform health metrics for executive leadership and automatically routes priority bug tickets to development sprints.</li>
             </ul>
           </article>
 
-          <article class="job-entry">
+          <article class="platform-item">
             <header>
-              <h3>Calibration Technician</h3>
-              <p><strong>K&amp;S Associates</strong> | Nashville, TN</p>
-              <p><time datetime="2022-04">April 2022</time> – <time datetime="2022-08">August 2022</time></p>
+              <h3>4. Localized Change-Detection Database & Regression Catching</h3>
             </header>
+            <p>A custom change-monitoring engine designed to bridge the gap between fast-moving agile releases and accessibility triage.</p>
             <ul>
-              <li>Conducted a variety of radiation therapy calibrations with a focus on accuracy and precision.</li>
-              <li>Developed comprehensive reports about completed calibrations, ensuring all relevant stakeholders had access to necessary information.</li>
+              <li>Periodically sweeps web platforms to detect DOM modifications, layout changes, and newly published content.</li>
+              <li>Automatically flags updates that bypassed manual accessibility review, ensuring regressions are caught and remediated before production release.</li>
             </ul>
           </article>
 
-          <article class="job-entry">
+          <article class="platform-item">
             <header>
-              <h3>Manager and Founder</h3>
-              <p><strong>Coffee Talk</strong> | Olathe, KS</p>
-              <p><time datetime="2018-03">March 2018</time> – <time datetime="2021-07">July 2021</time></p>
+              <h3>5. Automated Video & Media Accessibility Crawlers</h3>
             </header>
+            <p>Specialized automated scanners designed to enforce time-based media compliance (WCAG 1.2 and CVAA alignment).</p>
             <ul>
-              <li>Optimized coffee shop layout for better customer flow, seating capacity, and a welcoming vibe.</li>
-              <li>Built a user-friendly website and managed social media, boosting online engagement and inquiries.</li>
-              <li>Championed accessibility in both physical and digital spaces, ensuring ADA compliance and inclusivity.</li>
+              <li>Traverses platform pages to discover embedded video and audio player wrappers.</li>
+              <li>Systematically verifies the presence and synchronization of <strong>Closed Captions (CC)</strong>, <strong>Audio Descriptions (AD)</strong>, and full text transcripts attached to the page or media container.</li>
             </ul>
           </article>
-        </section>
-      </div>
-    </md-elevated-card>
 
-    <md-elevated-card class="about-section">
-      <div class="card-content">
-        <section aria-labelledby="certs-heading">
-          <h2 id="certs-heading">Certifications & Education</h2>
-
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <article class="platform-item">
             <header>
-              <p><time itemprop="dateIssued" datetime="2025-01">January 2025</time></p>
-              <h3><span itemprop="name">Certified Professional in Web Accessibility (CPWA)</span></h3>
-              <p><strong itemprop="recognizedBy">IAAP</strong></p>
+              <h3>6. AI-Assisted PDF Remediation Pipeline (<code>opendataloader-pdf</code> + Python)</h3>
+              <p class="platform-meta"><strong>Results:</strong> Reduced per-document remediation turnaround by <strong>80% (from 5 days to 1 day per document)</strong> across <strong>8,000+ assets</strong>.</p>
             </header>
-            <p itemprop="description">The CPWA from the IAAP is a combined credential that recognizes individuals who have earned both the CPACC and WAS certifications, demonstrating comprehensive knowledge of accessibility principles and advanced technical proficiency in web accessibility.</p>
+            <ul>
+              <li>Uses Python and <code>opendataloader-pdf</code> to extract structure, bounding boxes, and reading order.</li>
+              <li>Automatically generates structural tag trees (<code>&lt;Document&gt;</code>, <code>&lt;H1&gt;</code>–<code>&lt;H6&gt;</code>, <code>&lt;P&gt;</code>, <code>&lt;Table&gt;</code>, <code>&lt;Form&gt;</code>).</li>
+              <li>Enforces mandatory compliance checks and validates outputs with native screen reader users (JAWS/NVDA).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. FEATURE SPOTLIGHT: QUAVERMUSIC'S "CREATIVES" SUITE -->
+      <section class="section-card" aria-labelledby="creatives-heading">
+        <h2 id="creatives-heading"><span aria-hidden="true">🎨 </span>Feature Spotlight: QuaverMusic's "Creatives" Suite</h2>
+        <p class="section-tagline">Auditing & Accessibility Architecture for Complex Web Applications (Vue.js)</p>
+        <p>
+          One of my most significant technical achievements was serving as the <strong>Accessibility SME and Lead Auditor</strong> for <strong>QuaverMusic's "Creatives"</strong>—a premier suite of highly dynamic, canvas-driven, and interactive web creation tools built in <strong>Vue.js</strong>. Rather than treating these tools as inaccessible exceptions, I audited each application and delivered actionable remediation specifications, keyboard navigation models, and ARIA architectures for the development team:
+        </p>
+
+        <div class="creatives-grid">
+          <article class="creative-tool-item">
+            <h3><span aria-hidden="true">🎬 </span>Video Sound Effects Studio (Assistive Snap-to-Points & AD Audio Cues)</h3>
+            <p><strong>The Challenge:</strong> Enable blind and low-vision students to choose a video, explore the timeline, and attach sound effects to visual action points.</p>
+            <p><strong>The Accessibility Solution:</strong> Conceived and specified <strong>accessible keyboard snap-to-points for visual points of interest</strong> along the video timeline, paired with synchronized <strong>Audio Descriptions (AD)</strong>. Blind creators can play the AD track as an authentic reference cue, navigate between key events using keyboard commands, and place SFX with precision.</p>
           </article>
 
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
-            <header>
-              <p><time itemprop="dateIssued" datetime="2025-01">January 2025</time></p>
-              <h3><span itemprop="name">Web Accessibility Specialist (WAS)</span></h3>
-              <p><strong itemprop="recognizedBy">IAAP</strong></p>
-            </header>
-            <p itemprop="description">The WAS certification from the IAAP validates advanced technical expertise in evaluating, implementing, and remediating web accessibility in compliance with standards such as WCAG.</p>
+          <article class="creative-tool-item">
+            <h3><span aria-hidden="true">🎼 </span>Interactive Sheet Music Maker (Score Notation Editor)</h3>
+            <p>Audited and specified accessibility models for a browser-based musical notation editor (similar to MuseScore), defining keyboard schemes for navigating staves, selecting note values, placing pitches, and announcing measures via ARIA live regions.</p>
           </article>
 
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
-            <header>
-              <p><time itemprop="dateIssued" datetime="2024-05">May 2024</time></p>
-              <h3><span itemprop="name">Certified Professional in Accessibility Core Competencies (CPACC)</span></h3>
-              <p><strong itemprop="recognizedBy">IAAP</strong></p>
-            </header>
-            <p itemprop="description">The CPACC from the IAAP is a credential that demonstrates broad knowledge of accessibility principles, disability types, and universal design across information and communication technologies, built environments, and services.</p>
+          <article class="creative-tool-item">
+            <h3><span aria-hidden="true">🥁 </span>Drum Beat Sequencer</h3>
+            <p>Established keyboard matrix navigation (grid navigation pattern) and screen reader audio feedback allowing users to select drum kits, place beats along step grids, and manipulate tempo independently of mouse input.</p>
           </article>
 
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
-            <header>
-              <p><time itemprop="dateIssued" datetime="2022-04">April 2022</time></p>
-              <h3><span itemprop="name">Trusted Tester Certification</span></h3>
-              <p><strong itemprop="recognizedBy">U.S. Department of Homeland Security</strong></p>
-            </header>
-            <p itemprop="description">The Trusted Tester Certification, offered by the U.S. DHS, validates expertise in applying a standardized testing process to evaluate and verify web content and applications for compliance with the Section 508 accessibility standards (Certification # TT-2204-02664).</p>
+          <article class="creative-tool-item">
+            <h3><span aria-hidden="true">🎛️ </span>Multi-Track Loop Arranger (Digital Audio Workstation)</h3>
+            <p>Defined timeline scrubbing, track selection, and loop layering interactions so creators can arrange multi-track audio projects using assistive technology.</p>
           </article>
 
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
-            <header>
-              <p><time itemprop="dateIssued" datetime="2023-08">August 2023</time></p>
-              <h3><span itemprop="name">Assistive Technology Certifications</span></h3>
-              <p><strong itemprop="recognizedBy">Freedom Scientific / NV Access Limited</strong></p>
-            </header>
-            <p itemprop="description">Demonstrates expert-level proficiency in manual testing and troubleshooting with industry-leading screen readers, <strong>JAWS</strong> and <strong>NVDA</strong>, across various operating systems and browsers.</p>
+          <article class="creative-tool-item">
+            <h3><span aria-hidden="true">🖌️ </span>Visual Drawing-to-Sound Canvas Synthesizer</h3>
+            <p>Deployed accessible alternatives and keyboard sonification models for a creative canvas where users draw colored lines across musical measures that play back as distinct pitches and timbres.</p>
           </article>
 
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
-            <header>
-              <p><time itemprop="dateIssued" datetime="2022-02">February 2022</time></p>
-              <h3><span itemprop="name">Google UX Design Certificate</span></h3>
-              <p><strong itemprop="recognizedBy">Coursera/Google</strong></p>
-            </header>
-            <p itemprop="description">The Google UX Design Professional Certificate, offered through Coursera, prepares learners to design user-centered digital experiences by teaching key skills in user research, wireframing, prototyping, usability testing, and design tools such as Figma and Adobe XD.</p>
+          <article class="creative-tool-item">
+            <h3><span aria-hidden="true">🔬 </span>Scientific Acoustic Waveform Synthesizer</h3>
+            <p>Audited and established accessible slider, input, and readout patterns for an interactive laboratory where users adjust waveform properties (frequency, amplitude, harmonics) to explore sound physics.</p>
           </article>
 
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
-            <header>
-              <p><time itemprop="dateIssued" datetime="2021-09">September 2021</time></p>
-              <h3><span itemprop="name">MERN Full Stack Web Development</span></h3>
-              <p><strong itemprop="recognizedBy">MIT xPro</strong></p>
+          <article class="creative-tool-item">
+            <h3><span aria-hidden="true">🎸 </span>Guitar Chord & Rhythm Track Arranger</h3>
+            <p>Specified keyboard workflows and semantic landmarks for arranging guitar chord progressions and strumming rhythms onto a playback track.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. PROFESSIONAL EXPERIENCE -->
+      <section class="section-card" aria-labelledby="experience-heading">
+        <h2 id="experience-heading"><span aria-hidden="true">💼 </span>Professional Experience</h2>
+
+        <div class="jobs-list">
+          <article class="job-item" itemprop="hasOccupation" itemscope itemtype="https://schema.org/Occupation">
+            <header class="job-header">
+              <div>
+                <h3 class="job-title" itemprop="name">Digital Accessibility Manager</h3>
+                <p class="job-company"><strong><span itemprop="hiringOrganization">QuaverEd</span></strong> | Nashville, TN</p>
+              </div>
+              <p class="job-date"><time datetime="2024-10">October 2024</time> – <time>Present</time></p>
             </header>
-            <p itemprop="description">The Full Stack Web Development with MERN program from MIT xPro provides hands-on training in building and deploying web applications using the MERN stack—MongoDB, Express.js, React, and Node.js—while emphasizing scalable architecture, API development, and modern JavaScript practices.</p>
+            <ul>
+              <li>Direct enterprise digital accessibility strategy and governance across 20+ customer-facing digital applications, platforms, and curriculum ecosystems.</li>
+              <li>Architected and deployed the automated <strong>axe-core + AI compliance dashboard</strong> monitoring <strong>17,077 screens and 8,000+ PDFs</strong>.</li>
+              <li>Engineered the localized <strong>change-detection database</strong> and automated scanner to catch unreviewed releases and eliminate regressions.</li>
+              <li>Direct the accessibility roadmap to future-proof content for <strong>DOJ ADA Title II</strong>, <strong>Section 508</strong>, and <strong>WCAG 3.0 draft provisions</strong>, authoring the <a href="https://codea11y.dev/trackingwcag3/" target="_blank" rel="noopener noreferrer">codea11y.dev/trackingwcag3</a> knowledge platform.</li>
+              <li>Owned accessibility intake and operational backlog in Jira/Asana, achieving a <strong>95% defect backlog reduction over 4 years</strong> and cutting critical compliance risks by <strong>75%</strong>.</li>
+              <li>Audited and verified <strong>24 core UI design system components</strong> serving <strong>10M+ users globally</strong>.</li>
+              <li>Established structured user research channels partnering directly with screen reader power users and individuals with disabilities in User Acceptance Testing (UAT).</li>
+            </ul>
           </article>
 
-          <article class="cert-entry" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
-            <header>
-              <p><time itemprop="dateIssued" datetime="2002-06">June 2002</time></p>
-              <h3><span itemprop="name">Associate of Arts in Multimedia and Web Design</span></h3>
-              <p><strong itemprop="recognizedBy">Art Institute of Atlanta</strong></p>
+          <article class="job-item" itemprop="hasOccupation" itemscope itemtype="https://schema.org/Occupation">
+            <header class="job-header">
+              <div>
+                <h3 class="job-title" itemprop="name">Accessibility Audit Team Lead</h3>
+                <p class="job-company"><strong><span itemprop="hiringOrganization">QuaverEd</span></strong> | Nashville, TN</p>
+              </div>
+              <p class="job-date"><time datetime="2023-04">April 2023</time> – <time datetime="2024-10">October 2024</time></p>
             </header>
-            <p itemprop="description">Associate degree focused on multimedia and web design fundamentals, providing a foundation in visual design, web technologies, and multimedia production.</p>
+            <ul>
+              <li>Directed accessibility evaluations across 3,000+ screens, media players, and online documents against WCAG 2.2 AA and Section 508.</li>
+              <li>Authored customized Accessibility Conformance Reports (<strong>ACRs / VPATs 2.4</strong>) across all product lines for state, municipal, and public school procurement.</li>
+              <li>Designed and led internal accessibility training programs; personally coached and mentored <strong>5 cross-functional team members to earn their IAAP CPACC credentials</strong>.</li>
+              <li>Conducted rigorous manual screen reader audits (JAWS, NVDA, VoiceOver) across dynamic interactive media and web applications.</li>
+            </ul>
           </article>
 
-        </section>
-      </div>
-    </md-elevated-card>
-  </div>
-</Layout>
+          <article class="job-item" itemprop="hasOccupation" itemscope itemtype="https://schema.org/Occupation">
+            <header class="job-header">
+              <div>
+                <h3 class="job-title" itemprop="name">Accessibility Auditor</h3>
+                <p class="job-company"><strong><span itemprop="hiringOrganization">QuaverEd</span></strong> | Nashville, TN</p>
+              </div>
+              <p class="job-date"><time datetime="2022-08">August 2022</time> – <time datetime="2023-04">April 2023</time></p>
+            </header>
+            <ul>
+              <li>Conducted comprehensive manual and automated accessibility testing across 50+ web applications on Windows, macOS, and ChromeOS, improving baseline compliance scores by <strong>18% on average</strong>.</li>
+              <li>Translated complex WCAG criteria into actionable code recommendations and bug fixes in HTML, CSS, JavaScript, and WAI-ARIA.</li>
+            </ul>
+          </article>
+
+          <div class="prior-career-heading">
+            <h3>Prior Technical Quality Assurance & Engineering Career</h3>
+          </div>
+
+          <article class="job-item" itemprop="hasOccupation" itemscope itemtype="https://schema.org/Occupation">
+            <header class="job-header">
+              <div>
+                <h3 class="job-title" itemprop="name">Field Service Technician (Quality Assurance & Compliance)</h3>
+                <p class="job-company"><strong><span itemprop="hiringOrganization">Braun Intertec Corporation</span></strong> | Lenexa, KS</p>
+              </div>
+              <p class="job-date"><time datetime="2015-03">March 2015</time> – <time datetime="2018-03">March 2018</time></p>
+            </header>
+            <ul>
+              <li>Performed rigorous on-site quality assurance inspections and regulatory compliance evaluations on major engineering and construction infrastructure projects.</li>
+              <li>Verified technical implementations against strict municipal codes, blueprint specifications, and statutory guidelines.</li>
+              <li>Authored daily technical compliance documentation and communicated directly with project managers, civil engineers, and regulatory inspectors.</li>
+            </ul>
+          </article>
+
+          <article class="job-item" itemprop="hasOccupation" itemscope itemtype="https://schema.org/Occupation">
+            <header class="job-header">
+              <div>
+                <h3 class="job-title" itemprop="name">Field Equipment & Warehouse Supervisor / Laboratory Technician</h3>
+                <p class="job-company"><strong><span itemprop="hiringOrganization">Golder Associates (now WSP)</span></strong> | Atlanta, GA</p>
+              </div>
+              <p class="job-date"><time datetime="1998-06">June 1998</time> – <time datetime="2012-05">May 2012</time> (14-Year Tenure)</p>
+            </header>
+            <ul>
+              <li>Managed laboratory quality control, technical equipment calibration, and operational logistics for a premier global geotechnical and environmental engineering consultancy.</li>
+              <li>Developed Standard Operating Procedures (SOPs) and implemented comprehensive audit protocols to maintain strict data integrity and quality standards.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. CREDENTIALS & CERTIFICATIONS -->
+      <section class="section-card" aria-labelledby="certs-heading">
+        <h2 id="certs-heading"><span aria-hidden="true">🎖️ </span>Credentials & Certifications</h2>
+
+        <div class="certs-grid">
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2025">2025</time></span>
+            <h3 class="cert-title"><span itemprop="name">CPWA (Certified Professional in Web Accessibility)</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">IAAP</strong></p>
+            <p class="cert-desc" itemprop="description">Awarded to professionals holding both WAS and CPACC credentials, certifying advanced technical remediation skill and enterprise governance leadership.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2025">2025</time></span>
+            <h3 class="cert-title"><span itemprop="name">WAS (Web Accessibility Specialist)</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">IAAP</strong></p>
+            <p class="cert-desc" itemprop="description">Advanced technical qualification certifying expert-level ability to audit, remediate, and architect web code in full conformance with WCAG and Section 508 standards.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2024">2024</time></span>
+            <h3 class="cert-title"><span itemprop="name">CPACC (Certified Professional in Accessibility Core Competencies)</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">IAAP</strong></p>
+            <p class="cert-desc" itemprop="description">Foundational credential verifying broad multidisciplinary knowledge of disabilities, accessibility law, universal design, and assistive technology frameworks.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2022">2022</time></span>
+            <h3 class="cert-title"><span itemprop="name">DHS Trusted Tester Certification (# TT-2204-02664)</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">Department of Homeland Security (DHS) CXD</strong></p>
+            <p class="cert-desc" itemprop="description">Federal qualification recognizing mastery of the DHS Section 508 Trusted Tester testing process for web software, applications, and documents.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2023">2023</time></span>
+            <h3 class="cert-title"><span itemprop="name">JAWS Certified Individual</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">Freedom Scientific</strong></p>
+            <p class="cert-desc" itemprop="description">Certified mastery in advanced screen reader operation, speech parameters, braille display verification, and script/hotkey navigation with JAWS for Windows.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2023">2023</time></span>
+            <h3 class="cert-title"><span itemprop="name">NVDA Expert Certified</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">NV Access Limited</strong></p>
+            <p class="cert-desc" itemprop="description">Validated technical competency in NVDA screen reader auditing, speech/braille feedback inspection, and complex ARIA behavior verification.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2022">2022</time></span>
+            <h3 class="cert-title"><span itemprop="name">Google UX Design Professional Certificate</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">Google / Coursera</strong></p>
+            <p class="cert-desc" itemprop="description">Professional training covering user-centered design, inclusive design thinking, prototyping, wireframing, and user testing with diverse populations.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2021">2021</time></span>
+            <h3 class="cert-title"><span itemprop="name">Full Stack Development (MERN) Certificate</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">MIT xPro</strong></p>
+            <p class="cert-desc" itemprop="description">Rigorous program in modern web architecture, MongoDB, Express, React, Node.js, REST APIs, and automated front-end testing.</p>
+          </article>
+
+          <article class="cert-card" itemprop="hasCredential" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+            <span class="cert-year"><time itemprop="dateIssued" datetime="2002">2002</time></span>
+            <h3 class="cert-title"><span itemprop="name">Associate of Arts (A.A.) in Multimedia & Web Design</span></h3>
+            <p class="cert-issuer"><strong itemprop="recognizedBy">The Art Institute of Atlanta</strong></p>
+            <p class="cert-desc" itemprop="description">Foundational degree in visual hierarchy, web standards, multimedia development, and digital production.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. TECHNICAL SKILLS & COMPETENCIES -->
+      <section class="section-card" aria-labelledby="skills-heading">
+        <h2 id="skills-heading"><span aria-hidden="true">🛠️ </span>Technical Skills & Competencies</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Accessibility Standards & Frameworks</h3>
+            <p>WCAG 2.2 / 2.1 (Level AA/AAA), W3C WCAG 3.0 Draft Tracking, DOJ ADA Titles II & III (State/Local Gov & School Rules), Section 508, Section 504, CVAA, EN 301 549, European Accessibility Act (EAA), WAI-ARIA 1.2, VPAT 2.4 / ACR Authoring.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Assistive Technologies</h3>
+            <p>JAWS (Certified), NVDA (Expert Certified), VoiceOver (iOS/macOS), ChromeVox, TalkBack, Native Keyboard-Only Navigation, Screen Magnification (ZoomText).</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Automation, AI & QA Testing</h3>
+            <p>axe-core, axe DevTools Pro, WAVE, Python Web Crawlers & Bots, <code>opendataloader-pdf</code>, Localized Delta / Change-Detection Databases, Automated Video/Media Scanners (CC, AD, Transcripts), CI/CD & GitHub Actions Integration.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Development & UI Technologies</h3>
+            <p>HTML5 (Semantic), CSS3, JavaScript (ES6+), Vue.js, React, Next.js, MERN Stack, Design Systems & Component Libraries, REST APIs.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Design & Collaboration Tools</h3>
+            <p>Figma, Jira, Asana, VS Code, Git, GitHub, Adobe Acrobat Pro (TouchUp Reading Order / PAC 2021).</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Methodologies & Leadership</h3>
+            <p>Shift-Left QA Strategy, Inclusive User Research (UAT with Disabled Users), Community of Practice Leadership, CPACC Mentorship, Public Sector Procurement Governance.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. GET IN TOUCH -->
+      <section class="section-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading"><span aria-hidden="true">📬 </span>Get In Touch</h2>
+        <p class="lead-text">
+          Whether you are looking to future-proof your digital platforms against emerging <strong>DOJ Title II</strong> and <strong>WCAG 3.0</strong> mandates, build automated testing infrastructure, or make complex creative tools accessible to everyone:
+        </p>
+        <div class="contact-actions-grid">
+          <a class="contact-action-btn" href="mailto:Dwwestfall@protonmail.com">
+            <span class="action-icon" aria-hidden="true">✉️</span>
+            <div>
+              <span class="action-title">Email Direct</span>
+              <span class="action-subtitle">Dwwestfall@protonmail.com</span>
+            </div>
+          </a>
+          <a class="contact-action-btn" href="tel:4045191101">
+            <span class="action-icon" aria-hidden="true">📞</span>
+            <div>
+              <span class="action-title">Call or Text</span>
+              <span class="action-subtitle">(404) 519-1101</span>
+            </div>
+          </a>
+          <a class="contact-action-btn" href="https://www.linkedin.com/in/danielwestfall/" target="_blank" rel="noopener noreferrer">
+            <span class="action-icon" aria-hidden="true">💼</span>
+            <div>
+              <span class="action-title">LinkedIn Profile</span>
+              <span class="action-subtitle">in/danielwestfall</span>
+            </div>
+          </a>
+          <a class="contact-action-btn" href="https://codea11y.dev/trackingwcag3/" target="_blank" rel="noopener noreferrer">
+            <span class="action-icon" aria-hidden="true">📘</span>
+            <div>
+              <span class="action-title">WCAG 3 & Standards Hub</span>
+              <span class="action-subtitle">codea11y.dev/trackingwcag3</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+    <Footer />
+  </body>
+</html>
+
+<style>
+  /* Hero section matching homepage styling */
+  .hero-intro {
+    font-size: 1.1rem;
+    line-height: 1.55;
+    color: var(--md-sys-color-on-surface);
+    margin: 0.5rem 0 1.25rem 0;
+  }
+
+  /* Contact Chips */
+  .contact-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .chip-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 40px;
+    padding: 0.4rem 0.85rem;
+    background: var(--md-sys-color-surface-container);
+    color: var(--md-sys-color-on-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .chip-link {
+    color: var(--md-sys-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .chip-link:hover {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+
+  .chip-link:focus-visible {
+    outline: var(--c11y-focus-ring);
+    outline-offset: var(--c11y-focus-offset);
+  }
+
+  /* Connect Navigation Bar */
+  .connect-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .connect-nav a {
+    color: var(--md-sys-color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .connect-nav a:hover {
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .connect-nav a:focus-visible {
+    outline: var(--c11y-focus-ring);
+    outline-offset: var(--c11y-focus-offset);
+  }
+
+  .nav-sep {
+    color: var(--md-sys-color-outline);
+  }
+
+  /* Hero Action Buttons */
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px; /* WCAG 2.5.5 / 2.5.8 touch target */
+    padding: 0.5rem 1.5rem;
+    border-radius: 999px;
+    font-family: var(--font-family-primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .btn:focus-visible {
+    outline: var(--c11y-focus-ring);
+    outline-offset: var(--c11y-focus-offset);
+  }
+
+  .btn-primary {
+    background: var(--md-sys-color-primary);
+    color: var(--md-sys-color-on-primary);
+    border: 1px solid var(--md-sys-color-primary);
+  }
+
+  .btn-primary:hover {
+    background: var(--md-sys-color-on-primary-container);
+    color: var(--md-sys-color-primary-container);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--md-sys-color-primary);
+    border: 1px solid var(--md-sys-color-primary);
+  }
+
+  .btn-secondary:hover {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+
+  /* Section Cards - Unified across the entire page */
+  .section-card {
+    background: var(--md-sys-color-surface-container-low);
+    color: var(--md-sys-color-on-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-top: 2.5rem;
+  }
+
+  .section-card h2 {
+    font-family: var(--font-family-display);
+    font-size: 1.75rem;
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 1.25rem 0;
+    line-height: 1.3;
+  }
+
+  .section-tagline {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--md-sys-color-primary);
+    margin: -0.75rem 0 1rem 0;
+  }
+
+  .lead-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--md-sys-color-on-surface);
+    margin-bottom: 1rem;
+  }
+
+  .section-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 1rem 0;
+  }
+
+  .section-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .section-card ul {
+    margin: 0.5rem 0 1rem;
+    padding-left: 1.35rem;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .section-card li {
+    line-height: 1.6;
+    margin-bottom: 0.4rem;
+  }
+
+  /* Enterprise Impact Grid */
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .impact-stat {
+    background: var(--md-sys-color-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 12px;
+    padding: 1.25rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+
+  .impact-stat:hover {
+    transform: translateY(-2px);
+    border-color: var(--md-sys-color-primary);
+  }
+
+  .impact-metric {
+    font-family: var(--font-family-display);
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--md-sys-color-primary);
+    line-height: 1.1;
+  }
+
+  .impact-label {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  /* Platform Items */
+  .platform-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    margin-top: 1rem;
+  }
+
+  .platform-item {
+    padding-bottom: 1.75rem;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .platform-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .platform-item h3 {
+    font-family: var(--font-family-display);
+    font-size: 1.25rem;
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 0.35rem 0;
+  }
+
+  .platform-meta {
+    font-size: 0.85rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin-bottom: 0.5rem;
+  }
+
+  .platform-meta a {
+    color: var(--md-sys-color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  /* Creatives Suite Grid */
+  .creatives-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.25rem;
+  }
+
+  .creative-tool-item {
+    background: var(--md-sys-color-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-left: 4px solid var(--md-sys-color-primary);
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+  }
+
+  .creative-tool-item h3 {
+    font-family: var(--font-family-display);
+    font-size: 1.1rem;
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 0.5rem 0;
+  }
+
+  .creative-tool-item p {
+    margin: 0 0 0.5rem 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .creative-tool-item p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Job Items */
+  .jobs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .job-item {
+    padding-bottom: 1.75rem;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .job-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .job-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .job-title {
+    font-family: var(--font-family-display);
+    font-size: 1.3rem;
+    color: var(--md-sys-color-on-surface);
+    margin: 0 0 0.2rem 0;
+  }
+
+  .job-company {
+    font-size: 1rem;
+    color: var(--md-sys-color-primary);
+    margin: 0;
+  }
+
+  .job-date {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface-variant);
+    margin: 0;
+  }
+
+  .prior-career-heading {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background: var(--md-sys-color-surface-container);
+    border-radius: 8px;
+    border-left: 4px solid var(--md-sys-color-primary);
+  }
+
+  .prior-career-heading h3 {
+    font-family: var(--font-family-display);
+    font-size: 1.05rem;
+    color: var(--md-sys-color-on-surface);
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  /* Credentials Grid */
+  .certs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+
+  .cert-card {
+    background: var(--md-sys-color-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 12px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    transition: border-color 0.2s ease;
+  }
+
+  .cert-card:hover {
+    border-color: var(--md-sys-color-primary);
+  }
+
+  .cert-year {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--md-sys-color-primary);
+  }
+
+  .cert-title {
+    font-family: var(--font-family-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface);
+    margin: 0;
+    line-height: 1.35;
+  }
+
+  .cert-issuer {
+    font-size: 0.85rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin: 0;
+  }
+
+  .cert-desc {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--md-sys-color-on-surface);
+    margin-top: 0.35rem;
+  }
+
+  /* Technical Skills Grid */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+
+  .skill-card {
+    background: var(--md-sys-color-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+
+  .skill-card h3 {
+    font-family: var(--font-family-display);
+    font-size: 1.1rem;
+    color: var(--md-sys-color-primary);
+    margin: 0 0 0.5rem 0;
+  }
+
+  .skill-card p {
+    font-size: 0.925rem;
+    line-height: 1.55;
+    color: var(--md-sys-color-on-surface);
+    margin: 0;
+  }
+
+  /* Contact Actions Grid */
+  .contact-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .contact-action-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    min-height: 60px;
+    padding: 0.85rem 1.15rem;
+    background: var(--md-sys-color-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  }
+
+  .contact-action-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--md-sys-color-primary);
+    background: var(--md-sys-color-surface-container);
+  }
+
+  .contact-action-btn:focus-visible {
+    outline: var(--c11y-focus-ring);
+    outline-offset: var(--c11y-focus-offset);
+  }
+
+  .action-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  .action-title {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--md-sys-color-primary);
+    line-height: 1.2;
+  }
+
+  .action-subtitle {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin-top: 0.15rem;
+  }
+
+  /* Responsive layout rules */
+  @media (max-width: 720px) {
+    .section-card {
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    .section-card h2 {
+      font-size: 1.5rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .section-card {
+      padding: 1.25rem 1rem;
+      margin-top: 1.5rem;
+      border-radius: 12px;
+    }
+    .hero-actions {
+      flex-direction: column;
+    }
+    .btn {
+      width: 100%;
+    }
+  }
+</style>

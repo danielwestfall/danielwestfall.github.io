@@ -21,9 +21,7 @@ export const SOCIAL_LINKS = {
 // Side projects featured on the homepage, /projects and in the site nav.
 // `blog` is the slug of the launch post in src/content/blog/.
 export const WCAG_HUB_URL = 'https://codea11y.dev/trackingwcag3/';
-// The database-free EquiViewer demo is built from ./equiviewer and served
-// from this site (see scripts/copy-equiviewer.mjs).
-export const EQUIVIEWER_URL = '/equiviewer/video/';
+export const A11Y_ARCADE_URL = 'https://a11yarcade.onrender.com/';
 
 export interface Project {
   id: string;
@@ -55,18 +53,19 @@ export const PROJECTS: Project[] = [
     blog: 'tracking-wcag-launch',
   },
   {
-    id: 'equiviewer',
-    name: 'EquiViewer',
-    tagline: 'Audio description and hands-free playback for YouTube · live demo',
+    id: 'a11yarcade',
+    name: 'A11y Arcade',
+    tagline: 'The Mario Party of Accessibility & CPACC Mastery',
     description:
-      'An accessible video player that lets anyone add audio descriptions to an existing YouTube video, or break a how-to video into looping steps you can control by voice. This proof-of-concept runs entirely in your browser.',
+      'An accessible, real-time multiplayer party game and solo training suite for team meetings, accessibility workshops, and IAAP CPACC certification prep, grounded in the IAAP CPACC Body of Knowledge (BoK).',
     highlights: [
-      'Write audio descriptions that are spoken at the right moment, with pause or ducking',
-      'DIY mode: loop each step and say "next step" when your hands are busy',
-      'No sign-in and no server: tracks save in your browser and export as JSON, SSML or DAPT',
+      'Interactive multiplayer modes: Hot Potato Syndicate with social dividends and Grand Prix tactical racing',
+      'Solo AI bot arena with simulated study peers (Ada Alt-Text, Devin Div, Jordan Juris)',
+      'Weekly & all-time leaderboards, plus a persistent Missed Questions Study Hub mapped to CPACC domains',
     ],
-    url: EQUIVIEWER_URL,
-    cta: 'Try the EquiViewer demo',
-    blog: 'equiviewer-launch',
+    url: A11Y_ARCADE_URL,
+    cta: 'Play A11y Arcade',
+    source: 'https://github.com/danielwestfall/a11yarcade',
+    blog: 'a11y-arcade-launch',
   },
 ];

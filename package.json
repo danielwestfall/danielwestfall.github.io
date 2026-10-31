@@ -4,11 +4,9 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && npm run build:equiviewer",
-    "build:equiviewer": "cd equiviewer && npm run build && cd .. && node scripts/copy-equiviewer.mjs",
+    "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro",
-    "postinstall": "cd equiviewer && npm install --no-audit --no-fund"
+    "astro": "astro"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.7",
