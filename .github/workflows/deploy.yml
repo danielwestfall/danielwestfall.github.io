@@ -26,13 +26,10 @@ jobs:
         with:
           node-version: '20' # Use a current LTS version
           cache: 'npm'
-          cache-dependency-path: |
-            package-lock.json
-            equiviewer/package-lock.json
+          cache-dependency-path: package-lock.json
       - name: Install dependencies
-        # postinstall also installs the EquiViewer demo in ./equiviewer
         run: npm install
-      - name: Build the Astro site and the EquiViewer demo
+      - name: Build the Astro site
         run: npm run build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

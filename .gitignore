@@ -1,8 +1,5 @@
 # build output
 dist/
-# EquiViewer demo (Next.js static export, copied into dist/equiviewer/)
-equiviewer/.next/
-equiviewer/out/
 # generated types
 .astro/
 
