@@ -6,7 +6,7 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://danielwestfall.github.io',
+	site: 'https://codea11y.dev',
 	integrations: [mdx(), sitemap()],
 	vite: {
 		resolve: {

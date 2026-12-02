@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codea11y.dev/sitemap-index.xml
+Sitemap: https://codea11y.dev/trackingwcag3/sitemap-index.xml
